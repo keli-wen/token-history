@@ -1,34 +1,53 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-11-30T04:00:24Z",
+  "collectedAt": "2026-11-30T13:00:24Z",
   "date": "2026-11-30",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 26876968,
-      "costUSD": 8.971746,
-      "input": 1500976,
+      "cacheRead": 65229473,
+      "costUSD": 29.634179,
+      "input": 7097514,
       "models": {
         "gemini-4-carbon": {
           "cacheCreation": 0,
-          "cacheRead": 8594507,
-          "costUSD": 2.170665,
-          "input": 427282,
-          "output": 30330,
-          "total": 9052119
+          "cacheRead": 36375779,
+          "costUSD": 17.128518,
+          "input": 4942505,
+          "output": 207554,
+          "total": 41525838
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 18282461,
-          "costUSD": 6.801081,
-          "input": 1073694,
-          "output": 36107,
-          "total": 19392262
+          "cacheRead": 28853694,
+          "costUSD": 12.505661,
+          "input": 2155009,
+          "output": 72508,
+          "total": 31081211
         }
       },
-      "output": 66437,
-      "total": 28479451
+      "output": 280062,
+      "total": 72801752
+    },
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 1436032,
+      "costUSD": 2.504349,
+      "input": 167657,
+      "models": {
+        "gpt-6.2-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 1436032,
+          "input": 167657,
+          "output": 14717,
+          "reasoningOutput": 511,
+          "total": 1618406
+        }
+      },
+      "output": 14717,
+      "reasoningOutput": 511,
+      "total": 1618406
     }
   },
   "status": "partial",
