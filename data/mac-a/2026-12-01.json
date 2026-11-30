@@ -1,0 +1,63 @@
+{
+  "ccusageVersion": "20.1.2",
+  "collectedAt": "2026-11-30T16:30:24Z",
+  "date": "2026-12-01",
+  "host": "mac-a",
+  "sources": {
+    "antigravity": {
+      "cacheCreation": 0,
+      "cacheRead": 16551415,
+      "costUSD": 4.858342,
+      "input": 498919,
+      "models": {
+        "gemini-4-argon": {
+          "cacheCreation": 0,
+          "cacheRead": 703234,
+          "costUSD": 0.509129,
+          "input": 172783,
+          "output": 9324,
+          "total": 885341
+        },
+        "gemini-4-carbon": {
+          "cacheCreation": 0,
+          "cacheRead": 5119476,
+          "costUSD": 1.031806,
+          "input": 102424,
+          "output": 20638,
+          "total": 5242538
+        },
+        "gemini-4-neon": {
+          "cacheCreation": 0,
+          "cacheRead": 10728705,
+          "costUSD": 3.317407,
+          "input": 223712,
+          "output": 36343,
+          "total": 10988760
+        }
+      },
+      "output": 66305,
+      "total": 17160290
+    },
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 1806080,
+      "costUSD": 1.555832,
+      "input": 52610,
+      "models": {
+        "gpt-6.2-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 1806080,
+          "input": 52610,
+          "output": 10313,
+          "reasoningOutput": 3279,
+          "total": 1869003
+        }
+      },
+      "output": 10313,
+      "reasoningOutput": 3279,
+      "total": 1869003
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}

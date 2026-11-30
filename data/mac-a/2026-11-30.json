@@ -1,55 +1,55 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-11-30T13:00:24Z",
+  "collectedAt": "2026-11-30T16:30:24Z",
   "date": "2026-11-30",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 65229473,
-      "costUSD": 29.634179,
-      "input": 7097514,
+      "cacheRead": 111237202,
+      "costUSD": 49.425967,
+      "input": 11053305,
       "models": {
         "gemini-4-carbon": {
           "cacheCreation": 0,
-          "cacheRead": 36375779,
-          "costUSD": 17.128518,
-          "input": 4942505,
-          "output": 207554,
-          "total": 41525838
+          "cacheRead": 60700864,
+          "costUSD": 28.323676,
+          "input": 7658245,
+          "output": 362761,
+          "total": 68721870
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 28853694,
-          "costUSD": 12.505661,
-          "input": 2155009,
-          "output": 72508,
-          "total": 31081211
+          "cacheRead": 50536338,
+          "costUSD": 21.102291,
+          "input": 3395060,
+          "output": 118900,
+          "total": 54050298
         }
       },
-      "output": 280062,
-      "total": 72801752
+      "output": 481661,
+      "total": 123206661
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 1436032,
-      "costUSD": 2.504349,
-      "input": 167657,
+      "cacheRead": 3047808,
+      "costUSD": 5.607115,
+      "input": 411099,
       "models": {
         "gpt-6.2-astra": {
           "cacheCreation": 0,
-          "cacheRead": 1436032,
-          "input": 167657,
-          "output": 14717,
-          "reasoningOutput": 511,
-          "total": 1618406
+          "cacheRead": 3047808,
+          "input": 411099,
+          "output": 27480,
+          "reasoningOutput": 1080,
+          "total": 3486387
         }
       },
-      "output": 14717,
-      "reasoningOutput": 511,
-      "total": 1618406
+      "output": 27480,
+      "reasoningOutput": 1080,
+      "total": 3486387
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
