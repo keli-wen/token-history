@@ -1,0 +1,28 @@
+{
+  "ccusageVersion": "20.1.2",
+  "collectedAt": "2026-12-01T16:30:32Z",
+  "date": "2026-12-02",
+  "host": "mac-a",
+  "sources": {
+    "antigravity": {
+      "cacheCreation": 0,
+      "cacheRead": 93429,
+      "costUSD": 0.185794,
+      "input": 42175,
+      "models": {
+        "gemini-4-neon": {
+          "cacheCreation": 0,
+          "cacheRead": 93429,
+          "costUSD": 0.185794,
+          "input": 42175,
+          "output": 1498,
+          "total": 137102
+        }
+      },
+      "output": 1498,
+      "total": 138621
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
