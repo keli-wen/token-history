@@ -1,13 +1,13 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-01T04:00:09Z",
+  "collectedAt": "2026-12-01T13:00:09Z",
   "date": "2026-11-29",
   "host": "host2",
   "sources": {
     "codex": {
       "cacheCreation": 0,
       "cacheRead": 11745664,
-      "costUSD": 6.530542,
+      "costUSD": 8.239049,
       "input": 331059,
       "models": {
         "gpt-5.6-sol": {
