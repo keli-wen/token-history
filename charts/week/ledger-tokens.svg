@@ -18,7 +18,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </style>
 <rect class="bg" width="880" height="652"/>
 <text class="ts" x="28" y="32" font-size="20" font-style="italic">Weekly ledger</text>
-<text class="t2" x="28" y="52" font-size="12">Aug 17, 2026 – Dec 06, 2026 · 31B tokens over 16 weeks</text>
+<text class="t2" x="28" y="52" font-size="12">Aug 17, 2026 – Dec 06, 2026 · 32B tokens over 16 weeks</text>
 <rect class="s-claude" x="28" y="64" width="10" height="10" rx="2"/>
 <text class="t2" x="44" y="73" font-size="12">Claude Code</text>
 <rect class="s-codex" x="127" y="64" width="10" height="10" rx="2"/>
@@ -27,9 +27,9 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="t2" x="200" y="73" font-size="12">Gemini</text>
 <line class="grid" x1="28" y1="128" x2="848" y2="128"/>
 <text class="t2" x="28" y="116.0" font-size="12.5">Nov 30 – Dec 06</text>
-<path class="s-codex wip" d="M185.4,105.5 H190.7 V118.5 H185.4 A5.4,5.4 0 0 1 180.0,113.1 V110.9 A5.4,5.4 0 0 1 185.4,105.5 Z"/>
-<path class="s-gemini wip" d="M192.7,105.5 H262.5 A6.0,6.0 0 0 1 268.5,111.5 V112.5 A6.0,6.0 0 0 1 262.5,118.5 H192.7 V105.5 Z"/>
-<text class="tm" x="848" y="116.0" font-size="12" text-anchor="end">672M *</text>
+<path class="s-codex wip" d="M186.0,105.5 H194.1 V118.5 H186.0 A6.0,6.0 0 0 1 180.0,112.5 V111.5 A6.0,6.0 0 0 1 186.0,105.5 Z"/>
+<path class="s-gemini wip" d="M196.1,105.5 H290.9 A6.0,6.0 0 0 1 296.9,111.5 V112.5 A6.0,6.0 0 0 1 290.9,118.5 H196.1 V105.5 Z"/>
+<text class="tm" x="848" y="116.0" font-size="12" text-anchor="end">887M *</text>
 <line class="grid" x1="28" y1="160" x2="848" y2="160"/>
 <text class="t2" x="28" y="148.0" font-size="12.5">Nov 23 – 29</text>
 <path class="s-codex" d="M186.0,137.5 H224.1 V150.5 H186.0 A6.0,6.0 0 0 1 180.0,144.5 V143.5 A6.0,6.0 0 0 1 186.0,137.5 Z"/>
