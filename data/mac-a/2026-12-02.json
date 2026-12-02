@@ -1,53 +1,77 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-02T04:00:33Z",
+  "collectedAt": "2026-12-02T13:06:22Z",
   "date": "2026-12-02",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 182655547,
-      "costUSD": 62.054411,
-      "input": 6431960,
+      "cacheRead": 660196057,
+      "costUSD": 237.141342,
+      "input": 26820289,
       "models": {
         "gemini-4-carbon": {
           "cacheCreation": 0,
-          "cacheRead": 6557391,
-          "costUSD": 3.076934,
-          "input": 240944,
-          "output": 15335,
-          "total": 6813670
+          "cacheRead": 69160850,
+          "costUSD": 34.37679,
+          "input": 3084465,
+          "output": 245893,
+          "total": 72491208
+        },
+        "gemini-4-hydrogen-tiered-high": {
+          "cacheCreation": 0,
+          "cacheRead": 8114267,
+          "costUSD": 0.0,
+          "input": 627222,
+          "output": 25228,
+          "total": 8766717
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 176098156,
-          "costUSD": 58.977476,
-          "input": 6191016,
-          "output": 624133,
-          "total": 182913305
+          "cacheRead": 582920940,
+          "costUSD": 202.764552,
+          "input": 23108602,
+          "output": 1940597,
+          "total": 607970139
         }
       },
-      "output": 639468,
-      "total": 190060238
+      "output": 2211718,
+      "total": 690534802
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 24289792,
-      "costUSD": 21.916389,
-      "input": 1096064,
+      "cacheRead": 54239488,
+      "costUSD": 48.346723,
+      "input": 2765971,
       "models": {
+        "gpt-6.1-terra": {
+          "cacheCreation": 0,
+          "cacheRead": 2669568,
+          "input": 190727,
+          "output": 11791,
+          "reasoningOutput": 1307,
+          "total": 2872086
+        },
         "gpt-6.2-astra": {
           "cacheCreation": 0,
-          "cacheRead": 24289792,
-          "input": 1096064,
-          "output": 85799,
-          "reasoningOutput": 15993,
-          "total": 25471655
+          "cacheRead": 51344128,
+          "input": 2533414,
+          "output": 175980,
+          "reasoningOutput": 30710,
+          "total": 54053522
+        },
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 225792,
+          "input": 41830,
+          "output": 1316,
+          "reasoningOutput": 0,
+          "total": 268938
         }
       },
-      "output": 85799,
-      "reasoningOutput": 15993,
-      "total": 25471655
+      "output": 189087,
+      "reasoningOutput": 32017,
+      "total": 57194546
     }
   },
   "status": "partial",
