@@ -1,30 +1,30 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-03T13:00:29Z",
+  "collectedAt": "2026-12-03T16:30:38Z",
   "date": "2026-12-03",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 974657284,
-      "costUSD": 376.239762,
-      "input": 45559579,
+      "cacheRead": 1013442700,
+      "costUSD": 404.75663,
+      "input": 51788607,
       "models": {
         "gemini-4-carbon": {
           "cacheCreation": 0,
-          "cacheRead": 142972514,
-          "costUSD": 81.977075,
-          "input": 9796708,
-          "output": 441944,
-          "total": 153211166
+          "cacheRead": 145969776,
+          "costUSD": 85.308159,
+          "input": 10394071,
+          "output": 448119,
+          "total": 156811966
         },
         "gemini-4-hydrogen": {
           "cacheCreation": 0,
-          "cacheRead": 31020110,
-          "costUSD": 9.202816,
-          "input": 3459100,
-          "output": 129680,
-          "total": 34608890
+          "cacheRead": 31531202,
+          "costUSD": 10.40276,
+          "input": 4154183,
+          "output": 143192,
+          "total": 35828577
         },
         "gemini-4-hydrogen-tiered-high": {
           "cacheCreation": 0,
@@ -36,21 +36,21 @@
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 799554921,
-          "costUSD": 285.059871,
-          "input": 32047066,
-          "output": 2797065,
-          "total": 834399052
+          "cacheRead": 834831983,
+          "costUSD": 309.045711,
+          "input": 36983648,
+          "output": 2936783,
+          "total": 874752414
         }
       },
-      "output": 3378483,
-      "total": 1025772164
+      "output": 3537888,
+      "total": 1071078551
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 119618176,
-      "costUSD": 63.15005,
-      "input": 4181456,
+      "cacheRead": 137081088,
+      "costUSD": 67.361125,
+      "input": 4898577,
       "models": {
         "gpt-6.2-astra": {
           "cacheCreation": 0,
@@ -62,18 +62,18 @@
         },
         "gpt-6.2-sol": {
           "cacheCreation": 0,
-          "cacheRead": 70659200,
-          "input": 1816145,
-          "output": 207275,
-          "reasoningOutput": 73802,
-          "total": 72682620
+          "cacheRead": 88122112,
+          "input": 2533266,
+          "output": 276364,
+          "reasoningOutput": 91133,
+          "total": 90931742
         }
       },
-      "output": 380717,
-      "reasoningOutput": 103131,
-      "total": 124180349
+      "output": 449806,
+      "reasoningOutput": 120462,
+      "total": 142429471
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
