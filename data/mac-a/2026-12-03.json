@@ -1,61 +1,69 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-02T16:30:30Z",
+  "collectedAt": "2026-12-03T04:00:29Z",
   "date": "2026-12-03",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 35092415,
-      "costUSD": 8.739196,
-      "input": 868946,
+      "cacheRead": 245970810,
+      "costUSD": 93.834637,
+      "input": 11377013,
       "models": {
         "gemini-4-carbon": {
           "cacheCreation": 0,
-          "cacheRead": 227444,
-          "costUSD": 0.138801,
-          "input": 2733,
-          "output": 1671,
-          "total": 231848
+          "cacheRead": 51863383,
+          "costUSD": 31.903909,
+          "input": 4049278,
+          "output": 181024,
+          "total": 56093685
         },
         "gemini-4-hydrogen": {
           "cacheCreation": 0,
-          "cacheRead": 2288485,
-          "costUSD": 0.980139,
-          "input": 487792,
-          "output": 5397,
-          "total": 2781674
+          "cacheRead": 5228030,
+          "costUSD": 2.05828,
+          "input": 1002885,
+          "output": 10492,
+          "total": 6241407
+        },
+        "gemini-4-hydrogen-tiered-high": {
+          "cacheCreation": 0,
+          "cacheRead": 1109739,
+          "costUSD": 0.0,
+          "input": 256705,
+          "output": 9794,
+          "total": 1376238
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 32576486,
-          "costUSD": 7.620256,
-          "input": 378421,
-          "output": 81817,
-          "total": 33036724
+          "cacheRead": 187769658,
+          "costUSD": 59.872449,
+          "input": 6068145,
+          "output": 577284,
+          "total": 194415087
         }
       },
-      "output": 88885,
-      "total": 36082290
+      "output": 778594,
+      "total": 258557744
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 1214848,
-      "costUSD": 0.803963,
-      "input": 15263,
+      "cacheRead": 13482368,
+      "costUSD": 11.711994,
+      "input": 477865,
       "models": {
         "gpt-6.2-astra": {
           "cacheCreation": 0,
-          "cacheRead": 1214848,
-          "input": 15263,
-          "output": 4898,
-          "reasoningOutput": 1607,
-          "total": 1235009
+          "cacheRead": 13482368,
+          "input": 477865,
+          "output": 38842,
+          "reasoningOutput": 10100,
+          "total": 13999075
         }
       },
-      "output": 4898,
-      "reasoningOutput": 1607,
-      "total": 1235009
+      "output": 38842,
+      "reasoningOutput": 10100,
+      "total": 13999075
     }
   },
   "status": "partial",
