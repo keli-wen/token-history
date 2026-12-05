@@ -1,14 +1,14 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-05T13:00:48Z",
+  "collectedAt": "2026-12-05T16:30:29Z",
   "date": "2026-12-05",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 258308205,
-      "costUSD": 99.614612,
-      "input": 12719488,
+      "cacheRead": 270347930,
+      "costUSD": 104.435817,
+      "input": 13431010,
       "models": {
         "claude-opus-5-5": {
           "cacheCreation": 0,
@@ -44,15 +44,15 @@
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 238327919,
-          "costUSD": 82.2729,
-          "input": 8678629,
-          "output": 910059,
-          "total": 247916607
+          "cacheRead": 250367644,
+          "costUSD": 87.094105,
+          "input": 9390151,
+          "output": 938998,
+          "total": 260696793
         }
       },
-      "output": 970999,
-      "total": 272482559
+      "output": 999938,
+      "total": 285292518
     },
     "claude": {
       "cacheCreation": 1458349,
@@ -74,9 +74,9 @@
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 159112192,
-      "costUSD": 46.240132,
-      "input": 4219571,
+      "cacheRead": 188401792,
+      "costUSD": 53.756139,
+      "input": 4640432,
       "models": {
         "gpt-5.6-luna": {
           "cacheCreation": 0,
@@ -113,19 +113,19 @@
         },
         "gpt-6.2-sol": {
           "cacheCreation": 0,
-          "cacheRead": 128361856,
-          "input": 3614568,
+          "cacheRead": 157651456,
+          "input": 4035429,
           "modelNameIsFallback": true,
-          "output": 435159,
-          "reasoningOutput": 143438,
-          "total": 132411583
+          "output": 509543,
+          "reasoningOutput": 176715,
+          "total": 162196428
         }
       },
-      "output": 476704,
-      "reasoningOutput": 153899,
-      "total": 163808467
+      "output": 551088,
+      "reasoningOutput": 187176,
+      "total": 193593312
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
