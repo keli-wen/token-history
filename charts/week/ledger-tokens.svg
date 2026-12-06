@@ -18,7 +18,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </style>
 <rect class="bg" width="880" height="652"/>
 <text class="ts" x="28" y="32" font-size="20" font-style="italic">Weekly ledger</text>
-<text class="t2" x="28" y="52" font-size="12">Aug 17, 2026 – Dec 06, 2026 · 35B tokens over 16 weeks</text>
+<text class="t2" x="28" y="52" font-size="12">Aug 17, 2026 – Dec 06, 2026 · 36B tokens over 16 weeks</text>
 <rect class="s-claude" x="28" y="64" width="10" height="10" rx="2"/>
 <text class="t2" x="44" y="73" font-size="12">Claude Code</text>
 <rect class="s-codex" x="127" y="64" width="10" height="10" rx="2"/>
@@ -27,97 +27,97 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="t2" x="200" y="73" font-size="12">Gemini</text>
 <line class="grid" x1="28" y1="128" x2="848" y2="128"/>
 <text class="t2" x="28" y="116.0" font-size="12.5">Nov 30 – Dec 06</text>
-<path class="s-claude wip" d="M183.7,105.5 H187.4 V118.5 H183.7 A3.7,3.7 0 0 1 180.0,114.8 V109.2 A3.7,3.7 0 0 1 183.7,105.5 Z"/>
-<path class="s-codex wip" d="M189.4,105.5 H356.8 V118.5 H189.4 V105.5 Z"/>
-<path class="s-gemini wip" d="M358.8,105.5 H778.0 A6.0,6.0 0 0 1 784.0,111.5 V112.5 A6.0,6.0 0 0 1 778.0,118.5 H358.8 V105.5 Z"/>
-<text class="tn" x="848" y="116.0" font-size="12" text-anchor="end" font-weight="700">4.8B *</text>
+<path class="s-claude wip" d="M183.6,105.5 H187.3 V118.5 H183.6 A3.6,3.6 0 0 1 180.0,114.9 V109.1 A3.6,3.6 0 0 1 183.6,105.5 Z"/>
+<path class="s-codex wip" d="M189.3,105.5 H354.0 V118.5 H189.3 V105.5 Z"/>
+<path class="s-gemini wip" d="M356.0,105.5 H778.0 A6.0,6.0 0 0 1 784.0,111.5 V112.5 A6.0,6.0 0 0 1 778.0,118.5 H356.0 V105.5 Z"/>
+<text class="tn" x="848" y="116.0" font-size="12" text-anchor="end" font-weight="700">4.9B *</text>
 <line class="grid" x1="28" y1="160" x2="848" y2="160"/>
 <text class="t2" x="28" y="148.0" font-size="12.5">Nov 23 – 29</text>
-<path class="s-codex" d="M186.0,137.5 H221.9 V150.5 H186.0 A6.0,6.0 0 0 1 180.0,144.5 V143.5 A6.0,6.0 0 0 1 186.0,137.5 Z"/>
-<path class="s-gemini" d="M223.9,137.5 H505.5 A6.0,6.0 0 0 1 511.5,143.5 V144.5 A6.0,6.0 0 0 1 505.5,150.5 H223.9 V137.5 Z"/>
+<path class="s-codex" d="M186.0,137.5 H221.2 V150.5 H186.0 A6.0,6.0 0 0 1 180.0,144.5 V143.5 A6.0,6.0 0 0 1 186.0,137.5 Z"/>
+<path class="s-gemini" d="M223.2,137.5 H500.1 A6.0,6.0 0 0 1 506.1,143.5 V144.5 A6.0,6.0 0 0 1 500.1,150.5 H223.2 V137.5 Z"/>
 <text class="tm" x="848" y="148.0" font-size="12" text-anchor="end">2.6B</text>
 <line class="grid" x1="28" y1="192" x2="848" y2="192"/>
 <text class="t2" x="28" y="180.0" font-size="12.5">Nov 16 – 22</text>
-<path class="s-claude" d="M181.4,169.5 H182.7 V182.5 H181.4 A1.4,1.4 0 0 1 180.0,181.1 V170.9 A1.4,1.4 0 0 1 181.4,169.5 Z"/>
-<path class="s-codex" d="M184.7,169.5 H236.2 V182.5 H184.7 V169.5 Z"/>
-<path class="s-gemini" d="M238.2,169.5 H590.6 A6.0,6.0 0 0 1 596.6,175.5 V176.5 A6.0,6.0 0 0 1 590.6,182.5 H238.2 V169.5 Z"/>
+<path class="s-claude" d="M181.3,169.5 H182.6 V182.5 H181.3 A1.3,1.3 0 0 1 180.0,181.2 V170.8 A1.3,1.3 0 0 1 181.3,169.5 Z"/>
+<path class="s-codex" d="M184.6,169.5 H235.2 V182.5 H184.6 V169.5 Z"/>
+<path class="s-gemini" d="M237.2,169.5 H583.9 A6.0,6.0 0 0 1 589.9,175.5 V176.5 A6.0,6.0 0 0 1 583.9,182.5 H237.2 V169.5 Z"/>
 <text class="tm" x="848" y="180.0" font-size="12" text-anchor="end">3.3B</text>
 <line class="grid" x1="28" y1="224" x2="848" y2="224"/>
 <text class="t2" x="28" y="212.0" font-size="12.5">Nov 09 – 15</text>
-<path class="s-codex" d="M186.0,201.5 H382.6 V214.5 H186.0 A6.0,6.0 0 0 1 180.0,208.5 V207.5 A6.0,6.0 0 0 1 186.0,201.5 Z"/>
-<path class="s-gemini" d="M384.6,201.5 H589.2 A6.0,6.0 0 0 1 595.2,207.5 V208.5 A6.0,6.0 0 0 1 589.2,214.5 H384.6 V201.5 Z"/>
+<path class="s-codex" d="M186.0,201.5 H379.3 V214.5 H186.0 A6.0,6.0 0 0 1 180.0,208.5 V207.5 A6.0,6.0 0 0 1 186.0,201.5 Z"/>
+<path class="s-gemini" d="M381.3,201.5 H582.5 A6.0,6.0 0 0 1 588.5,207.5 V208.5 A6.0,6.0 0 0 1 582.5,214.5 H381.3 V201.5 Z"/>
 <text class="tm" x="848" y="212.0" font-size="12" text-anchor="end">3.3B</text>
 <line class="grid" x1="28" y1="256" x2="848" y2="256"/>
 <text class="t2" x="28" y="244.0" font-size="12.5">Nov 02 – 08</text>
 <path class="s-claude" d="M180.0,233.5 H180.0 V246.5 H180.0 V233.5 Z"/>
-<path class="s-codex" d="M182.0,233.5 H445.5 V246.5 H182.0 V233.5 Z"/>
-<path class="s-gemini" d="M447.5,233.5 H465.9 A6.0,6.0 0 0 1 471.9,239.5 V240.5 A6.0,6.0 0 0 1 465.9,246.5 H447.5 V233.5 Z"/>
+<path class="s-codex" d="M182.0,233.5 H441.2 V246.5 H182.0 V233.5 Z"/>
+<path class="s-gemini" d="M443.2,233.5 H461.2 A6.0,6.0 0 0 1 467.2,239.5 V240.5 A6.0,6.0 0 0 1 461.2,246.5 H443.2 V233.5 Z"/>
 <text class="tm" x="848" y="244.0" font-size="12" text-anchor="end">2.3B</text>
 <line class="grid" x1="28" y1="288" x2="848" y2="288"/>
 <text class="t2" x="28" y="276.0" font-size="12.5">Oct 26 – Nov 01</text>
-<path class="s-claude" d="M186.0,265.5 H296.4 V278.5 H186.0 A6.0,6.0 0 0 1 180.0,272.5 V271.5 A6.0,6.0 0 0 1 186.0,265.5 Z"/>
-<path class="s-codex" d="M298.4,265.5 H486.0 V278.5 H298.4 V265.5 Z"/>
-<path class="s-gemini" d="M488.0,265.5 H488.0 A0.0,0.0 0 0 1 488.0,265.5 V278.5 A0.0,0.0 0 0 1 488.0,278.5 H488.0 V265.5 Z"/>
+<path class="s-claude" d="M186.0,265.5 H294.5 V278.5 H186.0 A6.0,6.0 0 0 1 180.0,272.5 V271.5 A6.0,6.0 0 0 1 186.0,265.5 Z"/>
+<path class="s-codex" d="M296.5,265.5 H481.0 V278.5 H296.5 V265.5 Z"/>
+<path class="s-gemini" d="M483.0,265.5 H483.0 A0.0,0.0 0 0 1 483.0,265.5 V278.5 A0.0,0.0 0 0 1 483.0,278.5 H483.0 V265.5 Z"/>
 <text class="tm" x="848" y="276.0" font-size="12" text-anchor="end">2.5B</text>
 <line class="grid" x1="28" y1="320" x2="848" y2="320"/>
 <text class="t2" x="28" y="308.0" font-size="12.5">Oct 19 – 25</text>
-<path class="s-claude" d="M186.0,297.5 H590.9 V310.5 H186.0 A6.0,6.0 0 0 1 180.0,304.5 V303.5 A6.0,6.0 0 0 1 186.0,297.5 Z"/>
-<path class="s-codex" d="M592.9,297.5 H750.1 V310.5 H592.9 V297.5 Z"/>
-<path class="s-gemini" d="M752.1,297.5 H753.3 A1.2,1.2 0 0 1 754.5,298.7 V309.3 A1.2,1.2 0 0 1 753.3,310.5 H752.1 V297.5 Z"/>
+<path class="s-claude" d="M186.0,297.5 H584.2 V310.5 H186.0 A6.0,6.0 0 0 1 180.0,304.5 V303.5 A6.0,6.0 0 0 1 186.0,297.5 Z"/>
+<path class="s-codex" d="M586.2,297.5 H740.9 V310.5 H586.2 V297.5 Z"/>
+<path class="s-gemini" d="M742.9,297.5 H744.0 A1.2,1.2 0 0 1 745.2,298.7 V309.3 A1.2,1.2 0 0 1 744.0,310.5 H742.9 V297.5 Z"/>
 <text class="tm" x="848" y="308.0" font-size="12" text-anchor="end">4.6B</text>
 <line class="grid" x1="28" y1="352" x2="848" y2="352"/>
 <text class="t2" x="28" y="340.0" font-size="12.5">Oct 12 – 18</text>
-<path class="s-claude" d="M186.0,329.5 H447.4 V342.5 H186.0 A6.0,6.0 0 0 1 180.0,336.5 V335.5 A6.0,6.0 0 0 1 186.0,329.5 Z"/>
-<path class="s-codex" d="M449.4,329.5 H491.5 V342.5 H449.4 V329.5 Z"/>
-<path class="s-gemini" d="M493.5,329.5 H493.7 A0.2,0.2 0 0 1 493.8,329.7 V342.3 A0.2,0.2 0 0 1 493.7,342.5 H493.5 V329.5 Z"/>
+<path class="s-claude" d="M186.0,329.5 H443.1 V342.5 H186.0 A6.0,6.0 0 0 1 180.0,336.5 V335.5 A6.0,6.0 0 0 1 186.0,329.5 Z"/>
+<path class="s-codex" d="M445.1,329.5 H486.4 V342.5 H445.1 V329.5 Z"/>
+<path class="s-gemini" d="M488.4,329.5 H488.6 A0.2,0.2 0 0 1 488.8,329.7 V342.3 A0.2,0.2 0 0 1 488.6,342.5 H488.4 V329.5 Z"/>
 <text class="tm" x="848" y="340.0" font-size="12" text-anchor="end">2.5B</text>
 <line class="grid" x1="28" y1="384" x2="848" y2="384"/>
 <text class="t2" x="28" y="372.0" font-size="12.5">Oct 05 – 11</text>
-<path class="s-claude" d="M186.0,361.5 H525.4 V374.5 H186.0 A6.0,6.0 0 0 1 180.0,368.5 V367.5 A6.0,6.0 0 0 1 186.0,361.5 Z"/>
-<path class="s-codex" d="M527.4,361.5 H561.6 V374.5 H527.4 V361.5 Z"/>
-<path class="s-gemini" d="M563.6,361.5 H563.9 A0.4,0.4 0 0 1 564.3,361.9 V374.1 A0.4,0.4 0 0 1 563.9,374.5 H563.6 V361.5 Z"/>
+<path class="s-claude" d="M186.0,361.5 H519.8 V374.5 H186.0 A6.0,6.0 0 0 1 180.0,368.5 V367.5 A6.0,6.0 0 0 1 186.0,361.5 Z"/>
+<path class="s-codex" d="M521.8,361.5 H555.4 V374.5 H521.8 V361.5 Z"/>
+<path class="s-gemini" d="M557.4,361.5 H557.7 A0.4,0.4 0 0 1 558.1,361.9 V374.1 A0.4,0.4 0 0 1 557.7,374.5 H557.4 V361.5 Z"/>
 <text class="tm" x="848" y="372.0" font-size="12" text-anchor="end">3.1B</text>
 <line class="grid" x1="28" y1="416" x2="848" y2="416"/>
 <text class="t2" x="28" y="404.0" font-size="12.5">Sep 28 – Oct 04</text>
 <path class="s-claude" d="M180.0,393.5 H180.0 V406.5 H180.0 V393.5 Z"/>
-<path class="s-codex" d="M182.0,393.5 H202.2 V406.5 H182.0 V393.5 Z"/>
-<path class="s-gemini" d="M204.2,393.5 H204.2 A0.0,0.0 0 0 1 204.2,393.5 V406.5 A0.0,0.0 0 0 1 204.2,406.5 H204.2 V393.5 Z"/>
+<path class="s-codex" d="M182.0,393.5 H201.8 V406.5 H182.0 V393.5 Z"/>
+<path class="s-gemini" d="M203.8,393.5 H203.9 A0.0,0.0 0 0 1 203.9,393.5 V406.5 A0.0,0.0 0 0 1 203.9,406.5 H203.8 V393.5 Z"/>
 <text class="tm" x="848" y="404.0" font-size="12" text-anchor="end">192M</text>
 <line class="grid" x1="28" y1="448" x2="848" y2="448"/>
 <text class="t2" x="28" y="436.0" font-size="12.5">Sep 21 – 27</text>
-<path class="s-claude" d="M186.0,425.5 H200.9 V438.5 H186.0 A6.0,6.0 0 0 1 180.0,432.5 V431.5 A6.0,6.0 0 0 1 186.0,425.5 Z"/>
-<path class="s-codex" d="M202.9,425.5 H228.8 V438.5 H202.9 V425.5 Z"/>
-<path class="s-gemini" d="M230.8,425.5 H231.1 A0.3,0.3 0 0 1 231.4,425.8 V438.2 A0.3,0.3 0 0 1 231.1,438.5 H230.8 V425.5 Z"/>
+<path class="s-claude" d="M186.0,425.5 H200.5 V438.5 H186.0 A6.0,6.0 0 0 1 180.0,432.5 V431.5 A6.0,6.0 0 0 1 186.0,425.5 Z"/>
+<path class="s-codex" d="M202.5,425.5 H227.9 V438.5 H202.5 V425.5 Z"/>
+<path class="s-gemini" d="M229.9,425.5 H230.2 A0.3,0.3 0 0 1 230.5,425.8 V438.2 A0.3,0.3 0 0 1 230.2,438.5 H229.9 V425.5 Z"/>
 <text class="tm" x="848" y="436.0" font-size="12" text-anchor="end">410M</text>
 <line class="grid" x1="28" y1="480" x2="848" y2="480"/>
 <text class="t2" x="28" y="468.0" font-size="12.5">Sep 14 – 20</text>
-<path class="s-claude" d="M186.0,457.5 H199.3 V470.5 H186.0 A6.0,6.0 0 0 1 180.0,464.5 V463.5 A6.0,6.0 0 0 1 186.0,457.5 Z"/>
-<path class="s-codex" d="M201.3,457.5 H216.7 V470.5 H201.3 V457.5 Z"/>
-<path class="s-gemini" d="M218.7,457.5 H229.7 A6.0,6.0 0 0 1 235.7,463.5 V464.5 A6.0,6.0 0 0 1 229.7,470.5 H218.7 V457.5 Z"/>
+<path class="s-claude" d="M186.0,457.5 H198.9 V470.5 H186.0 A6.0,6.0 0 0 1 180.0,464.5 V463.5 A6.0,6.0 0 0 1 186.0,457.5 Z"/>
+<path class="s-codex" d="M200.9,457.5 H216.1 V470.5 H200.9 V457.5 Z"/>
+<path class="s-gemini" d="M218.1,457.5 H228.8 A6.0,6.0 0 0 1 234.8,463.5 V464.5 A6.0,6.0 0 0 1 228.8,470.5 H218.1 V457.5 Z"/>
 <text class="tm" x="848" y="468.0" font-size="12" text-anchor="end">445M</text>
 <line class="grid" x1="28" y1="512" x2="848" y2="512"/>
 <text class="t2" x="28" y="500.0" font-size="12.5">Sep 07 – 13</text>
-<path class="s-claude" d="M186.0,489.5 H321.2 V502.5 H186.0 A6.0,6.0 0 0 1 180.0,496.5 V495.5 A6.0,6.0 0 0 1 186.0,489.5 Z"/>
-<path class="s-codex" d="M323.2,489.5 H380.4 V502.5 H323.2 V489.5 Z"/>
-<path class="s-gemini" d="M382.4,489.5 H395.7 A6.0,6.0 0 0 1 401.7,495.5 V496.5 A6.0,6.0 0 0 1 395.7,502.5 H382.4 V489.5 Z"/>
+<path class="s-claude" d="M186.0,489.5 H318.9 V502.5 H186.0 A6.0,6.0 0 0 1 180.0,496.5 V495.5 A6.0,6.0 0 0 1 186.0,489.5 Z"/>
+<path class="s-codex" d="M320.9,489.5 H377.1 V502.5 H320.9 V489.5 Z"/>
+<path class="s-gemini" d="M379.1,489.5 H392.1 A6.0,6.0 0 0 1 398.1,495.5 V496.5 A6.0,6.0 0 0 1 392.1,502.5 H379.1 V489.5 Z"/>
 <text class="tm" x="848" y="500.0" font-size="12" text-anchor="end">1.8B</text>
 <line class="grid" x1="28" y1="544" x2="848" y2="544"/>
 <text class="t2" x="28" y="532.0" font-size="12.5">Aug 31 – Sep 06</text>
-<path class="s-claude" d="M186.0,521.5 H224.4 V534.5 H186.0 A6.0,6.0 0 0 1 180.0,528.5 V527.5 A6.0,6.0 0 0 1 186.0,521.5 Z"/>
-<path class="s-codex" d="M226.4,521.5 H296.1 V534.5 H226.4 V521.5 Z"/>
-<path class="s-gemini" d="M298.1,521.5 H304.0 A5.9,5.9 0 0 1 310.0,527.4 V528.6 A5.9,5.9 0 0 1 304.0,534.5 H298.1 V521.5 Z"/>
+<path class="s-claude" d="M186.0,521.5 H223.7 V534.5 H186.0 A6.0,6.0 0 0 1 180.0,528.5 V527.5 A6.0,6.0 0 0 1 186.0,521.5 Z"/>
+<path class="s-codex" d="M225.7,521.5 H294.1 V534.5 H225.7 V521.5 Z"/>
+<path class="s-gemini" d="M296.1,521.5 H302.0 A5.9,5.9 0 0 1 307.9,527.4 V528.6 A5.9,5.9 0 0 1 302.0,534.5 H296.1 V521.5 Z"/>
 <text class="tm" x="848" y="532.0" font-size="12" text-anchor="end">1.0B</text>
 <line class="grid" x1="28" y1="576" x2="848" y2="576"/>
 <text class="t2" x="28" y="564.0" font-size="12.5">Aug 24 – 30</text>
-<path class="s-claude" d="M186.0,553.5 H265.8 V566.5 H186.0 A6.0,6.0 0 0 1 180.0,560.5 V559.5 A6.0,6.0 0 0 1 186.0,553.5 Z"/>
-<path class="s-codex" d="M267.8,553.5 H381.0 V566.5 H267.8 V553.5 Z"/>
-<path class="s-gemini" d="M383.0,553.5 H387.5 A4.5,4.5 0 0 1 391.9,558.0 V562.0 A4.5,4.5 0 0 1 387.5,566.5 H383.0 V553.5 Z"/>
+<path class="s-claude" d="M186.0,553.5 H264.3 V566.5 H186.0 A6.0,6.0 0 0 1 180.0,560.5 V559.5 A6.0,6.0 0 0 1 186.0,553.5 Z"/>
+<path class="s-codex" d="M266.3,553.5 H377.7 V566.5 H266.3 V553.5 Z"/>
+<path class="s-gemini" d="M379.7,553.5 H384.1 A4.4,4.4 0 0 1 388.5,557.9 V562.1 A4.4,4.4 0 0 1 384.1,566.5 H379.7 V553.5 Z"/>
 <text class="tm" x="848" y="564.0" font-size="12" text-anchor="end">1.7B</text>
 <line class="grid" x1="28" y1="608" x2="848" y2="608"/>
 <text class="t2" x="28" y="596.0" font-size="12.5">Aug 17 – 23</text>
-<path class="s-claude" d="M186.0,585.5 H232.8 V598.5 H186.0 A6.0,6.0 0 0 1 180.0,592.5 V591.5 A6.0,6.0 0 0 1 186.0,585.5 Z"/>
-<path class="s-codex" d="M234.8,585.5 H277.4 V598.5 H234.8 V585.5 Z"/>
-<path class="s-gemini" d="M279.4,585.5 H284.1 A4.7,4.7 0 0 1 288.8,590.2 V593.8 A4.7,4.7 0 0 1 284.1,598.5 H279.4 V585.5 Z"/>
+<path class="s-claude" d="M186.0,585.5 H231.9 V598.5 H186.0 A6.0,6.0 0 0 1 180.0,592.5 V591.5 A6.0,6.0 0 0 1 186.0,585.5 Z"/>
+<path class="s-codex" d="M233.9,585.5 H275.8 V598.5 H233.9 V585.5 Z"/>
+<path class="s-gemini" d="M277.8,585.5 H282.4 A4.6,4.6 0 0 1 287.0,590.1 V593.9 A4.6,4.6 0 0 1 282.4,598.5 H277.8 V585.5 Z"/>
 <text class="tm" x="848" y="596.0" font-size="12" text-anchor="end">867M</text>
 <text class="tm" x="28" y="638" font-size="10.5">Generated 2026-12-06 04:00 UTC</text>
 </svg>
