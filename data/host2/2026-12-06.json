@@ -1,0 +1,45 @@
+{
+  "ccusageVersion": "20.1.2",
+  "collectedAt": "2026-12-06T13:00:10Z",
+  "date": "2026-12-06",
+  "host": "host2",
+  "sources": {
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 12324096,
+      "costUSD": 3.230113,
+      "input": 301950,
+      "models": {
+        "gpt-5.6-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 815360,
+          "input": 66832,
+          "output": 9824,
+          "reasoningOutput": 4609,
+          "total": 892016
+        },
+        "gpt-5.6-terra": {
+          "cacheCreation": 0,
+          "cacheRead": 1033472,
+          "input": 80950,
+          "output": 12628,
+          "reasoningOutput": 3241,
+          "total": 1127050
+        },
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 10475264,
+          "input": 154168,
+          "output": 31756,
+          "reasoningOutput": 14926,
+          "total": 10661188
+        }
+      },
+      "output": 54208,
+      "reasoningOutput": 22776,
+      "total": 12680254
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
