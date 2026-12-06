@@ -1,14 +1,14 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-06T13:00:39Z",
+  "collectedAt": "2026-12-06T16:30:48Z",
   "date": "2026-12-06",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 113537226,
-      "costUSD": 63.397237,
-      "input": 11238377,
+      "cacheRead": 114677007,
+      "costUSD": 64.765405,
+      "input": 11627419,
       "models": {
         "gemini-4-carbon": {
           "cacheCreation": 0,
@@ -28,15 +28,15 @@
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 93928720,
-          "costUSD": 44.56776,
-          "input": 6506289,
-          "output": 532520,
-          "total": 100967529
+          "cacheRead": 95068501,
+          "costUSD": 45.935928,
+          "input": 6895331,
+          "output": 533370,
+          "total": 102497202
         }
       },
-      "output": 585661,
-      "total": 125608966
+      "output": 586511,
+      "total": 127139794
     },
     "codex": {
       "cacheCreation": 0,
@@ -75,6 +75,6 @@
       "total": 27851159
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
