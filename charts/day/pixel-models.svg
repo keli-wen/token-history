@@ -507,6 +507,6 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <text class="tm" x="839" y="393" font-size="10.5" text-anchor="middle" font-family="var(--fm)">12/07</text>
 <text class="tn" x="761" y="208" font-size="11" font-weight="700" text-anchor="middle">1.5B</text>
-<text class="tn" x="839" y="348" font-size="11" font-weight="700" text-anchor="middle">26M</text>
-<text class="tm" x="28" y="416" font-size="10.5">Generated 2026-12-07 04:00 UTC</text>
+<text class="tn" x="839" y="348" font-size="11" font-weight="700" text-anchor="middle">35M</text>
+<text class="tm" x="28" y="416" font-size="10.5">Generated 2026-12-07 13:00 UTC</text>
 </svg>
