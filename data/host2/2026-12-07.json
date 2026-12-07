@@ -1,0 +1,54 @@
+{
+  "ccusageVersion": "20.1.2",
+  "collectedAt": "2026-12-07T13:00:06Z",
+  "date": "2026-12-07",
+  "host": "host2",
+  "sources": {
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 8545920,
+      "costUSD": 5.213616,
+      "input": 433151,
+      "models": {
+        "gpt-5.6-luna": {
+          "cacheCreation": 0,
+          "cacheRead": 163328,
+          "input": 49848,
+          "modelNameIsFallback": true,
+          "output": 1165,
+          "reasoningOutput": 525,
+          "total": 214341
+        },
+        "gpt-5.6-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 4384640,
+          "input": 229881,
+          "output": 27074,
+          "reasoningOutput": 9871,
+          "total": 4641595
+        },
+        "gpt-5.6-terra": {
+          "cacheCreation": 0,
+          "cacheRead": 983040,
+          "input": 69267,
+          "output": 10872,
+          "reasoningOutput": 3559,
+          "total": 1063179
+        },
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 3014912,
+          "input": 84155,
+          "output": 10963,
+          "reasoningOutput": 2639,
+          "total": 3110030
+        }
+      },
+      "output": 50074,
+      "reasoningOutput": 16594,
+      "total": 9029145
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
