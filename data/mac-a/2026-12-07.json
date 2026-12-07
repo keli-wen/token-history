@@ -1,62 +1,110 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-07T04:00:29Z",
+  "collectedAt": "2026-12-07T13:00:49Z",
   "date": "2026-12-07",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 17531452,
-      "costUSD": 9.463097,
-      "input": 1588488,
+      "cacheRead": 697306516,
+      "costUSD": 156.008029,
+      "input": 49872283,
       "models": {
+        "claude-opus-5-5": {
+          "cacheCreation": 0,
+          "cacheRead": 5191514,
+          "costUSD": 4.205111,
+          "input": 469362,
+          "output": 64468,
+          "total": 5725344
+        },
+        "claude-opus-5-5-medium": {
+          "cacheCreation": 0,
+          "cacheRead": 1751875,
+          "costUSD": 2.844043,
+          "input": 373227,
+          "output": 50038,
+          "total": 2175140
+        },
+        "gemini-4-carbon": {
+          "cacheCreation": 0,
+          "cacheRead": 44724404,
+          "costUSD": 35.817125,
+          "input": 4935151,
+          "output": 257929,
+          "total": 49917484
+        },
+        "gemini-4-hydrogen": {
+          "cacheCreation": 0,
+          "cacheRead": 17501772,
+          "costUSD": 3.669886,
+          "input": 1042757,
+          "output": 36385,
+          "total": 18580914
+        },
+        "gemini-4-hydrogen-tiered-high": {
+          "cacheCreation": 0,
+          "cacheRead": 330177062,
+          "costUSD": 0.0,
+          "input": 28462164,
+          "output": 1339803,
+          "total": 359979029
+        },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 17531452,
-          "costUSD": 9.463097,
-          "input": 1588488,
-          "output": 62431,
-          "total": 19182371
+          "cacheRead": 297959889,
+          "costUSD": 109.471864,
+          "input": 14589622,
+          "output": 745383,
+          "total": 313294894
         }
       },
-      "output": 62431,
-      "total": 19257801
+      "output": 2494006,
+      "total": 751149481
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 6011264,
-      "costUSD": 2.251061,
-      "input": 290517,
+      "cacheRead": 172906240,
+      "costUSD": 51.467253,
+      "input": 6739760,
       "models": {
         "gpt-5.6-luna": {
           "cacheCreation": 0,
-          "cacheRead": 178816,
-          "input": 89729,
+          "cacheRead": 2059392,
+          "input": 556997,
           "modelNameIsFallback": true,
-          "output": 350,
-          "reasoningOutput": 126,
-          "total": 268895
+          "output": 2507,
+          "reasoningOutput": 812,
+          "total": 2618896
+        },
+        "gpt-6.1-terra": {
+          "cacheCreation": 0,
+          "cacheRead": 5262208,
+          "input": 267583,
+          "output": 4289,
+          "reasoningOutput": 705,
+          "total": 5534080
         },
         "gpt-6.2-astra": {
           "cacheCreation": 0,
-          "cacheRead": 867328,
-          "input": 90465,
-          "output": 6730,
-          "reasoningOutput": 623,
-          "total": 964523
+          "cacheRead": 8900224,
+          "input": 662842,
+          "output": 76013,
+          "reasoningOutput": 12670,
+          "total": 9639079
         },
         "gpt-6.2-sol": {
           "cacheCreation": 0,
-          "cacheRead": 4965120,
-          "input": 110323,
-          "output": 17211,
-          "reasoningOutput": 6170,
-          "total": 5092654
+          "cacheRead": 156684416,
+          "input": 5252338,
+          "output": 520891,
+          "reasoningOutput": 147941,
+          "total": 162457645
         }
       },
-      "output": 24291,
-      "reasoningOutput": 6919,
-      "total": 6326072
+      "output": 603700,
+      "reasoningOutput": 162128,
+      "total": 180249700
     }
   },
   "status": "partial",
