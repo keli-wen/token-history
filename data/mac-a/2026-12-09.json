@@ -1,26 +1,70 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-08T16:30:35Z",
+  "collectedAt": "2026-12-09T04:00:49Z",
   "date": "2026-12-09",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 14389930,
-      "costUSD": 5.454049,
-      "input": 646670,
+      "cacheRead": 261685609,
+      "costUSD": 93.485416,
+      "input": 9532974,
       "models": {
+        "gemini-4-carbon": {
+          "cacheCreation": 0,
+          "cacheRead": 7337647,
+          "costUSD": 3.548165,
+          "input": 323184,
+          "output": 20808,
+          "total": 7681639
+        },
+        "gemini-4-hydrogen": {
+          "cacheCreation": 0,
+          "cacheRead": 2159765,
+          "costUSD": 0.821789,
+          "input": 261546,
+          "output": 23987,
+          "total": 2445298
+        },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 14389930,
-          "costUSD": 5.454049,
-          "input": 646670,
-          "output": 61722,
-          "total": 15098322
+          "cacheRead": 252188197,
+          "costUSD": 89.115462,
+          "input": 8948244,
+          "output": 1037003,
+          "total": 262173444
         }
       },
-      "output": 61722,
-      "total": 15126970
+      "output": 1081798,
+      "total": 272923143
+    },
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 50448768,
+      "costUSD": 10.178993,
+      "input": 1780289,
+      "models": {
+        "gpt-5.6-luna": {
+          "cacheCreation": 0,
+          "cacheRead": 11380224,
+          "input": 299968,
+          "modelNameIsFallback": true,
+          "output": 10633,
+          "reasoningOutput": 3079,
+          "total": 11690825
+        },
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 39068544,
+          "input": 1480321,
+          "output": 129433,
+          "reasoningOutput": 34647,
+          "total": 40678298
+        }
+      },
+      "output": 140066,
+      "reasoningOutput": 37726,
+      "total": 52369123
     }
   },
   "status": "partial",
