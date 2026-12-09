@@ -49,15 +49,15 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="hx2" x="750.0" y="250.0" font-size="12" text-anchor="start" transform="rotate(-1.4 750.0 250.0)">15M*</text>
 </g>
 <g class="late">
-<path fill="none" stroke="var(--claude)" stroke-width="1.6" stroke-linecap="round" d="M744.0,276.0 Q722.2,303.3 719.0,338.0"/>
-<path fill="none" stroke="var(--claude)" stroke-width="1.6" stroke-linecap="round" d="M716.9,332.9 L719.0,338.0 M719.0,338.0 L722.0,333.4"/>
-<text class="hx" x="750.0" y="274.0" font-size="13" text-anchor="start" font-weight="700" transform="rotate(0.3 750.0 274.0)">CLAUDE CODE</text>
-<text class="hx2" x="750.0" y="290.0" font-size="12" text-anchor="start" transform="rotate(-0.1 750.0 290.0)">0*</text>
+<path fill="none" stroke="var(--codex)" stroke-width="1.6" stroke-linecap="round" d="M744.0,276.0 Q722.2,303.3 719.0,338.0"/>
+<path fill="none" stroke="var(--codex)" stroke-width="1.6" stroke-linecap="round" d="M716.9,332.9 L719.0,338.0 M719.0,338.0 L722.0,333.4"/>
+<text class="hx" x="750.0" y="274.0" font-size="13" text-anchor="start" font-weight="700" transform="rotate(0.3 750.0 274.0)">CODEX</text>
+<text class="hx2" x="750.0" y="290.0" font-size="12" text-anchor="start" transform="rotate(-0.1 750.0 290.0)">87K*</text>
 </g>
 <g class="late">
-<path fill="none" stroke="var(--codex)" stroke-width="1.6" stroke-linecap="round" d="M744.0,316.0 Q724.9,319.5 719.0,338.0"/>
-<path fill="none" stroke="var(--codex)" stroke-width="1.6" stroke-linecap="round" d="M718.0,332.6 L719.0,338.0 M719.0,338.0 L722.9,334.2"/>
-<text class="hx" x="750.0" y="314.0" font-size="13" text-anchor="start" font-weight="700" transform="rotate(0.3 750.0 314.0)">CODEX</text>
+<path fill="none" stroke="var(--claude)" stroke-width="1.6" stroke-linecap="round" d="M744.0,316.0 Q724.9,319.5 719.0,338.0"/>
+<path fill="none" stroke="var(--claude)" stroke-width="1.6" stroke-linecap="round" d="M718.0,332.6 L719.0,338.0 M719.0,338.0 L722.9,334.2"/>
+<text class="hx" x="750.0" y="314.0" font-size="13" text-anchor="start" font-weight="700" transform="rotate(0.3 750.0 314.0)">CLAUDE CODE</text>
 <text class="hx2" x="750.0" y="330.0" font-size="12" text-anchor="start" transform="rotate(0.4 750.0 330.0)">0*</text>
 </g>
 <g class="late">
@@ -67,5 +67,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="hx" x="331.9" y="88.0" font-size="13.5" text-anchor="start" font-weight="700" transform="rotate(0.6 331.9 88.0)">THE DAY THE AGENTS TOOK OVER</text>
 <text class="hx2" x="333.9" y="105.0" font-size="12" text-anchor="start" transform="rotate(1.3 333.9 105.0)">(1.2B tokens. one day. nov 16.)</text>
 </g>
-<text class="hxm" x="28.0" y="386.0" font-size="11" text-anchor="start" transform="rotate(-0.5 28.0 386.0)">Generated 2026-12-08 16:30 UTC</text>
+<text class="hxm" x="28.0" y="386.0" font-size="11" text-anchor="start" transform="rotate(-0.5 28.0 386.0)">Generated 2026-12-09 04:00 UTC</text>
 </svg>
