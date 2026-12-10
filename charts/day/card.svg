@@ -41,8 +41,8 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </g>
 <g class="b" style="animation-delay:320ms">
 <path class="s-claude" d="M50.7,176.0 H53.4 V185.0 H50.7 A2.7,2.7 0 0 1 48.0,182.3 V178.7 A2.7,2.7 0 0 1 50.7,176.0 Z"/>
-<path class="s-codex" d="M55.4,176.0 H243.3 V185.0 H55.4 V176.0 Z"/>
-<path class="s-gemini" d="M245.3,176.0 H827.5 A4.5,4.5 0 0 1 832.0,180.5 V180.5 A4.5,4.5 0 0 1 827.5,185.0 H245.3 V176.0 Z"/>
+<path class="s-codex" d="M55.4,176.0 H243.4 V185.0 H55.4 V176.0 Z"/>
+<path class="s-gemini" d="M245.4,176.0 H827.5 A4.5,4.5 0 0 1 832.0,180.5 V180.5 A4.5,4.5 0 0 1 827.5,185.0 H245.4 V176.0 Z"/>
 <circle class="s-claude" cx="53" cy="203" r="4"/>
 <text class="t2" x="63" y="207" font-size="12">Claude Code 1% · 122M</text>
 <circle class="s-codex" cx="229.79999999999998" cy="203" r="4"/>
@@ -50,5 +50,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <circle class="s-gemini" cx="372.6" cy="203" r="4"/>
 <text class="t2" x="382.6" y="207" font-size="12">Gemini 75% · 13B</text>
 </g>
-<text class="tm" x="48" y="226" font-size="10">Generated 2026-12-10 04:01 UTC</text>
+<text class="tm" x="48" y="226" font-size="10">Generated 2026-12-10 13:00 UTC</text>
 </svg>
