@@ -28,19 +28,19 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <line class="grid" x1="28" y1="128" x2="848" y2="128"/>
 <text class="t2" x="28" y="116.0" font-size="12.5">Dec 07 – 13</text>
 <path class="s-claude wip" d="M180.0,105.5 H180.0 V118.5 H180.0 V105.5 Z"/>
-<path class="s-codex wip" d="M182.0,105.5 H331.3 V118.5 H182.0 V105.5 Z"/>
-<path class="s-gemini wip" d="M333.3,105.5 H779.0 A6.0,6.0 0 0 1 785.0,111.5 V112.5 A6.0,6.0 0 0 1 779.0,118.5 H333.3 V105.5 Z"/>
+<path class="s-codex wip" d="M182.0,105.5 H331.4 V118.5 H182.0 V105.5 Z"/>
+<path class="s-gemini wip" d="M333.4,105.5 H779.0 A6.0,6.0 0 0 1 785.0,111.5 V112.5 A6.0,6.0 0 0 1 779.0,118.5 H333.4 V105.5 Z"/>
 <text class="tn" x="848" y="116.0" font-size="12" text-anchor="end" font-weight="700">5.7B *</text>
 <line class="grid" x1="28" y1="160" x2="848" y2="160"/>
 <text class="t2" x="28" y="148.0" font-size="12.5">Nov 30 – Dec 06</text>
 <path class="s-claude" d="M183.0,137.5 H185.9 V150.5 H183.0 A3.0,3.0 0 0 1 180.0,147.5 V140.5 A3.0,3.0 0 0 1 183.0,137.5 Z"/>
 <path class="s-codex" d="M187.9,137.5 H332.4 V150.5 H187.9 V137.5 Z"/>
-<path class="s-gemini" d="M334.4,137.5 H699.0 A6.0,6.0 0 0 1 705.0,143.5 V144.5 A6.0,6.0 0 0 1 699.0,150.5 H334.4 V137.5 Z"/>
+<path class="s-gemini" d="M334.4,137.5 H698.9 A6.0,6.0 0 0 1 704.9,143.5 V144.5 A6.0,6.0 0 0 1 698.9,150.5 H334.4 V137.5 Z"/>
 <text class="tm" x="848" y="148.0" font-size="12" text-anchor="end">5.0B</text>
 <line class="grid" x1="28" y1="192" x2="848" y2="192"/>
 <text class="t2" x="28" y="180.0" font-size="12.5">Nov 23 – 29</text>
-<path class="s-codex" d="M186.0,169.5 H214.9 V182.5 H186.0 A6.0,6.0 0 0 1 180.0,176.5 V175.5 A6.0,6.0 0 0 1 186.0,169.5 Z"/>
-<path class="s-gemini" d="M216.9,169.5 H452.4 A6.0,6.0 0 0 1 458.4,175.5 V176.5 A6.0,6.0 0 0 1 452.4,182.5 H216.9 V169.5 Z"/>
+<path class="s-codex" d="M186.0,169.5 H214.8 V182.5 H186.0 A6.0,6.0 0 0 1 180.0,176.5 V175.5 A6.0,6.0 0 0 1 186.0,169.5 Z"/>
+<path class="s-gemini" d="M216.8,169.5 H452.4 A6.0,6.0 0 0 1 458.4,175.5 V176.5 A6.0,6.0 0 0 1 452.4,182.5 H216.8 V169.5 Z"/>
 <text class="tm" x="848" y="180.0" font-size="12" text-anchor="end">2.6B</text>
 <line class="grid" x1="28" y1="224" x2="848" y2="224"/>
 <text class="t2" x="28" y="212.0" font-size="12.5">Nov 16 – 22</text>
@@ -50,8 +50,8 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="tm" x="848" y="212.0" font-size="12" text-anchor="end">3.3B</text>
 <line class="grid" x1="28" y1="256" x2="848" y2="256"/>
 <text class="t2" x="28" y="244.0" font-size="12.5">Nov 09 – 15</text>
-<path class="s-codex" d="M186.0,233.5 H349.9 V246.5 H186.0 A6.0,6.0 0 0 1 180.0,240.5 V239.5 A6.0,6.0 0 0 1 186.0,233.5 Z"/>
-<path class="s-gemini" d="M351.9,233.5 H522.7 A6.0,6.0 0 0 1 528.7,239.5 V240.5 A6.0,6.0 0 0 1 522.7,246.5 H351.9 V233.5 Z"/>
+<path class="s-codex" d="M186.0,233.5 H349.8 V246.5 H186.0 A6.0,6.0 0 0 1 180.0,240.5 V239.5 A6.0,6.0 0 0 1 186.0,233.5 Z"/>
+<path class="s-gemini" d="M351.8,233.5 H522.7 A6.0,6.0 0 0 1 528.7,239.5 V240.5 A6.0,6.0 0 0 1 522.7,246.5 H351.8 V233.5 Z"/>
 <text class="tm" x="848" y="244.0" font-size="12" text-anchor="end">3.3B</text>
 <line class="grid" x1="28" y1="288" x2="848" y2="288"/>
 <text class="t2" x="28" y="276.0" font-size="12.5">Nov 02 – 08</text>
@@ -61,27 +61,27 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="tm" x="848" y="276.0" font-size="12" text-anchor="end">2.3B</text>
 <line class="grid" x1="28" y1="320" x2="848" y2="320"/>
 <text class="t2" x="28" y="308.0" font-size="12.5">Oct 26 – Nov 01</text>
-<path class="s-claude" d="M186.0,297.5 H277.5 V310.5 H186.0 A6.0,6.0 0 0 1 180.0,304.5 V303.5 A6.0,6.0 0 0 1 186.0,297.5 Z"/>
-<path class="s-codex" d="M279.5,297.5 H436.7 V310.5 H279.5 V297.5 Z"/>
-<path class="s-gemini" d="M438.7,297.5 H438.7 A0.0,0.0 0 0 1 438.7,297.5 V310.5 A0.0,0.0 0 0 1 438.7,310.5 H438.7 V297.5 Z"/>
+<path class="s-claude" d="M186.0,297.5 H277.4 V310.5 H186.0 A6.0,6.0 0 0 1 180.0,304.5 V303.5 A6.0,6.0 0 0 1 186.0,297.5 Z"/>
+<path class="s-codex" d="M279.4,297.5 H436.6 V310.5 H279.4 V297.5 Z"/>
+<path class="s-gemini" d="M438.6,297.5 H438.6 A0.0,0.0 0 0 1 438.6,297.5 V310.5 A0.0,0.0 0 0 1 438.6,310.5 H438.6 V297.5 Z"/>
 <text class="tm" x="848" y="308.0" font-size="12" text-anchor="end">2.5B</text>
 <line class="grid" x1="28" y1="352" x2="848" y2="352"/>
 <text class="t2" x="28" y="340.0" font-size="12.5">Oct 19 – 25</text>
-<path class="s-claude" d="M186.0,329.5 H524.8 V342.5 H186.0 A6.0,6.0 0 0 1 180.0,336.5 V335.5 A6.0,6.0 0 0 1 186.0,329.5 Z"/>
-<path class="s-codex" d="M526.8,329.5 H658.6 V342.5 H526.8 V329.5 Z"/>
-<path class="s-gemini" d="M660.6,329.5 H661.6 A1.0,1.0 0 0 1 662.5,330.5 V341.5 A1.0,1.0 0 0 1 661.6,342.5 H660.6 V329.5 Z"/>
+<path class="s-claude" d="M186.0,329.5 H524.7 V342.5 H186.0 A6.0,6.0 0 0 1 180.0,336.5 V335.5 A6.0,6.0 0 0 1 186.0,329.5 Z"/>
+<path class="s-codex" d="M526.7,329.5 H658.5 V342.5 H526.7 V329.5 Z"/>
+<path class="s-gemini" d="M660.5,329.5 H661.4 A1.0,1.0 0 0 1 662.4,330.5 V341.5 A1.0,1.0 0 0 1 661.4,342.5 H660.5 V329.5 Z"/>
 <text class="tm" x="848" y="340.0" font-size="12" text-anchor="end">4.6B</text>
 <line class="grid" x1="28" y1="384" x2="848" y2="384"/>
 <text class="t2" x="28" y="372.0" font-size="12.5">Oct 12 – 18</text>
 <path class="s-claude" d="M186.0,361.5 H404.3 V374.5 H186.0 A6.0,6.0 0 0 1 180.0,368.5 V367.5 A6.0,6.0 0 0 1 186.0,361.5 Z"/>
 <path class="s-codex" d="M406.3,361.5 H441.3 V374.5 H406.3 V361.5 Z"/>
-<path class="s-gemini" d="M443.3,361.5 H443.5 A0.1,0.1 0 0 1 443.6,361.6 V374.4 A0.1,0.1 0 0 1 443.5,374.5 H443.3 V361.5 Z"/>
+<path class="s-gemini" d="M443.3,361.5 H443.4 A0.1,0.1 0 0 1 443.5,361.6 V374.4 A0.1,0.1 0 0 1 443.4,374.5 H443.3 V361.5 Z"/>
 <text class="tm" x="848" y="372.0" font-size="12" text-anchor="end">2.5B</text>
 <line class="grid" x1="28" y1="416" x2="848" y2="416"/>
 <text class="t2" x="28" y="404.0" font-size="12.5">Oct 05 – 11</text>
-<path class="s-claude" d="M186.0,393.5 H469.8 V406.5 H186.0 A6.0,6.0 0 0 1 180.0,400.5 V399.5 A6.0,6.0 0 0 1 186.0,393.5 Z"/>
-<path class="s-codex" d="M471.8,393.5 H500.2 V406.5 H471.8 V393.5 Z"/>
-<path class="s-gemini" d="M502.2,393.5 H502.5 A0.3,0.3 0 0 1 502.8,393.8 V406.2 A0.3,0.3 0 0 1 502.5,406.5 H502.2 V393.5 Z"/>
+<path class="s-claude" d="M186.0,393.5 H469.7 V406.5 H186.0 A6.0,6.0 0 0 1 180.0,400.5 V399.5 A6.0,6.0 0 0 1 186.0,393.5 Z"/>
+<path class="s-codex" d="M471.7,393.5 H500.1 V406.5 H471.7 V393.5 Z"/>
+<path class="s-gemini" d="M502.1,393.5 H502.4 A0.3,0.3 0 0 1 502.7,393.8 V406.2 A0.3,0.3 0 0 1 502.4,406.5 H502.1 V393.5 Z"/>
 <text class="tm" x="848" y="404.0" font-size="12" text-anchor="end">3.1B</text>
 <line class="grid" x1="28" y1="448" x2="848" y2="448"/>
 <text class="t2" x="28" y="436.0" font-size="12.5">Sep 28 – Oct 04</text>
@@ -93,7 +93,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="t2" x="28" y="468.0" font-size="12.5">Sep 21 – 27</text>
 <path class="s-claude" d="M186.0,457.5 H197.2 V470.5 H186.0 A6.0,6.0 0 0 1 180.0,464.5 V463.5 A6.0,6.0 0 0 1 186.0,457.5 Z"/>
 <path class="s-codex" d="M199.2,457.5 H220.6 V470.5 H199.2 V457.5 Z"/>
-<path class="s-gemini" d="M222.6,457.5 H222.9 A0.3,0.3 0 0 1 223.2,457.8 V470.2 A0.3,0.3 0 0 1 222.9,470.5 H222.6 V457.5 Z"/>
+<path class="s-gemini" d="M222.6,457.5 H222.9 A0.3,0.3 0 0 1 223.1,457.8 V470.2 A0.3,0.3 0 0 1 222.9,470.5 H222.6 V457.5 Z"/>
 <text class="tm" x="848" y="468.0" font-size="12" text-anchor="end">410M</text>
 <line class="grid" x1="28" y1="512" x2="848" y2="512"/>
 <text class="t2" x="28" y="500.0" font-size="12.5">Sep 14 – 20</text>
@@ -110,14 +110,14 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <line class="grid" x1="28" y1="576" x2="848" y2="576"/>
 <text class="t2" x="28" y="564.0" font-size="12.5">Aug 31 – Sep 06</text>
 <path class="s-claude" d="M186.0,553.5 H217.0 V566.5 H186.0 A6.0,6.0 0 0 1 180.0,560.5 V559.5 A6.0,6.0 0 0 1 186.0,553.5 Z"/>
-<path class="s-codex" d="M219.0,553.5 H277.2 V566.5 H219.0 V553.5 Z"/>
-<path class="s-gemini" d="M279.2,553.5 H284.2 A5.0,5.0 0 0 1 289.2,558.5 V561.5 A5.0,5.0 0 0 1 284.2,566.5 H279.2 V553.5 Z"/>
+<path class="s-codex" d="M219.0,553.5 H277.1 V566.5 H219.0 V553.5 Z"/>
+<path class="s-gemini" d="M279.1,553.5 H284.1 A5.0,5.0 0 0 1 289.1,558.5 V561.5 A5.0,5.0 0 0 1 284.1,566.5 H279.1 V553.5 Z"/>
 <text class="tm" x="848" y="564.0" font-size="12" text-anchor="end">1.0B</text>
 <line class="grid" x1="28" y1="608" x2="848" y2="608"/>
 <text class="t2" x="28" y="596.0" font-size="12.5">Aug 24 – 30</text>
 <path class="s-claude" d="M186.0,585.5 H251.7 V598.5 H186.0 A6.0,6.0 0 0 1 180.0,592.5 V591.5 A6.0,6.0 0 0 1 186.0,585.5 Z"/>
 <path class="s-codex" d="M253.7,585.5 H348.5 V598.5 H253.7 V585.5 Z"/>
-<path class="s-gemini" d="M350.5,585.5 H354.3 A3.8,3.8 0 0 1 358.0,589.3 V594.7 A3.8,3.8 0 0 1 354.3,598.5 H350.5 V585.5 Z"/>
+<path class="s-gemini" d="M350.5,585.5 H354.2 A3.8,3.8 0 0 1 358.0,589.3 V594.7 A3.8,3.8 0 0 1 354.2,598.5 H350.5 V585.5 Z"/>
 <text class="tm" x="848" y="596.0" font-size="12" text-anchor="end">1.7B</text>
-<text class="tm" x="28" y="638" font-size="10.5">Generated 2026-12-12 04:01 UTC</text>
+<text class="tm" x="28" y="638" font-size="10.5">Generated 2026-12-12 13:00 UTC</text>
 </svg>
