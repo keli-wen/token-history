@@ -48,7 +48,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <circle class="s-codex" cx="229.79999999999998" cy="203" r="4"/>
 <text class="t2" x="239.79999999999998" y="207" font-size="12">Codex 21% · 3.7B</text>
 <circle class="s-gemini" cx="372.6" cy="203" r="4"/>
-<text class="t2" x="382.6" y="207" font-size="12">Gemini 79% · 14B</text>
+<text class="t2" x="382.6" y="207" font-size="12">Gemini 78% · 14B</text>
 </g>
-<text class="tm" x="48" y="226" font-size="10">Generated 2026-12-11 16:31 UTC</text>
+<text class="tm" x="48" y="226" font-size="10">Generated 2026-12-12 04:00 UTC</text>
 </svg>
