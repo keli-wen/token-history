@@ -1,70 +1,86 @@
 {
   "ccusageVersion": "20.1.3",
-  "collectedAt": "2026-12-13T04:04:18Z",
+  "collectedAt": "2026-12-13T13:00:51Z",
   "date": "2026-12-13",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 23476959,
-      "costUSD": 17.40017,
-      "input": 2989497,
+      "cacheRead": 158899769,
+      "costUSD": 80.965607,
+      "input": 13256229,
       "models": {
         "gemini-4-carbon": {
           "cacheCreation": 0,
-          "cacheRead": 69804,
-          "costUSD": 0.543741,
-          "input": 76240,
-          "output": 3589,
-          "total": 149633
+          "cacheRead": 6388966,
+          "costUSD": 4.727985,
+          "input": 521928,
+          "output": 19646,
+          "total": 6930540
+        },
+        "gemini-4-hydrogen-tiered-high": {
+          "cacheCreation": 0,
+          "cacheRead": 7206632,
+          "costUSD": 0.0,
+          "input": 886054,
+          "output": 39409,
+          "total": 8132095
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 23407155,
-          "costUSD": 16.856429,
-          "input": 2913257,
-          "output": 92759,
-          "total": 26413171
+          "cacheRead": 145304171,
+          "costUSD": 76.237622,
+          "input": 11848247,
+          "output": 403703,
+          "total": 157556121
         }
       },
-      "output": 96348,
-      "total": 26784736
+      "output": 462758,
+      "total": 173574428
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 206921600,
-      "costUSD": 96.510975,
-      "input": 3123575,
+      "cacheRead": 463439744,
+      "costUSD": 188.558904,
+      "input": 8020029,
       "models": {
         "gpt-5.6-luna": {
           "cacheCreation": 0,
-          "cacheRead": 21333760,
-          "input": 1482248,
+          "cacheRead": 45936256,
+          "input": 2393588,
           "modelNameIsFallback": true,
-          "output": 25628,
-          "reasoningOutput": 8252,
-          "total": 22841636
+          "output": 50458,
+          "reasoningOutput": 15844,
+          "total": 48380302
+        },
+        "gpt-6.1-terra": {
+          "cacheCreation": 0,
+          "cacheRead": 21000960,
+          "input": 670214,
+          "output": 22195,
+          "reasoningOutput": 3337,
+          "total": 21693369
         },
         "gpt-6.2-sol": {
           "cacheCreation": 0,
-          "cacheRead": 8157184,
-          "input": 254865,
-          "output": 45689,
-          "reasoningOutput": 13790,
-          "total": 8457738
+          "cacheRead": 85774336,
+          "input": 2022612,
+          "output": 381362,
+          "reasoningOutput": 118908,
+          "total": 88178310
         },
         "gpt-6.3-astra": {
           "cacheCreation": 0,
-          "cacheRead": 177430656,
-          "input": 1386462,
-          "output": 297770,
-          "reasoningOutput": 40271,
-          "total": 179114888
+          "cacheRead": 310728192,
+          "input": 2933615,
+          "output": 526830,
+          "reasoningOutput": 64507,
+          "total": 314188637
         }
       },
-      "output": 369087,
-      "reasoningOutput": 62313,
-      "total": 210414262
+      "output": 980845,
+      "reasoningOutput": 202596,
+      "total": 472440618
     }
   },
   "status": "partial",
