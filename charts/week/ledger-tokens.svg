@@ -51,7 +51,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <line class="grid" x1="28" y1="256" x2="848" y2="256"/>
 <text class="t2" x="28" y="244.0" font-size="12.5">Nov 09 – 15</text>
 <path class="s-codex" d="M186.0,233.5 H345.1 V246.5 H186.0 A6.0,6.0 0 0 1 180.0,240.5 V239.5 A6.0,6.0 0 0 1 186.0,233.5 Z"/>
-<path class="s-gemini" d="M347.1,233.5 H513.2 A6.0,6.0 0 0 1 519.2,239.5 V240.5 A6.0,6.0 0 0 1 513.2,246.5 H347.1 V233.5 Z"/>
+<path class="s-gemini" d="M347.1,233.5 H513.1 A6.0,6.0 0 0 1 519.1,239.5 V240.5 A6.0,6.0 0 0 1 513.1,246.5 H347.1 V233.5 Z"/>
 <text class="tm" x="848" y="244.0" font-size="12" text-anchor="end">3.3B</text>
 <line class="grid" x1="28" y1="288" x2="848" y2="288"/>
 <text class="t2" x="28" y="276.0" font-size="12.5">Nov 02 – 08</text>
@@ -68,8 +68,8 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <line class="grid" x1="28" y1="352" x2="848" y2="352"/>
 <text class="t2" x="28" y="340.0" font-size="12.5">Oct 19 – 25</text>
 <path class="s-claude" d="M186.0,329.5 H515.3 V342.5 H186.0 A6.0,6.0 0 0 1 180.0,336.5 V335.5 A6.0,6.0 0 0 1 186.0,329.5 Z"/>
-<path class="s-codex" d="M517.3,329.5 H645.4 V342.5 H517.3 V329.5 Z"/>
-<path class="s-gemini" d="M647.4,329.5 H648.3 A1.0,1.0 0 0 1 649.3,330.5 V341.5 A1.0,1.0 0 0 1 648.3,342.5 H647.4 V329.5 Z"/>
+<path class="s-codex" d="M517.3,329.5 H645.3 V342.5 H517.3 V329.5 Z"/>
+<path class="s-gemini" d="M647.3,329.5 H648.3 A1.0,1.0 0 0 1 649.3,330.5 V341.5 A1.0,1.0 0 0 1 648.3,342.5 H647.3 V329.5 Z"/>
 <text class="tm" x="848" y="340.0" font-size="12" text-anchor="end">4.6B</text>
 <line class="grid" x1="28" y1="384" x2="848" y2="384"/>
 <text class="t2" x="28" y="372.0" font-size="12.5">Oct 12 – 18</text>
@@ -119,5 +119,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <path class="s-codex" d="M251.7,585.5 H343.8 V598.5 H251.7 V585.5 Z"/>
 <path class="s-gemini" d="M345.8,585.5 H349.5 A3.7,3.7 0 0 1 353.1,589.2 V594.8 A3.7,3.7 0 0 1 349.5,598.5 H345.8 V585.5 Z"/>
 <text class="tm" x="848" y="596.0" font-size="12" text-anchor="end">1.7B</text>
-<text class="tm" x="28" y="638" font-size="10.5">Generated 2026-12-12 16:30 UTC</text>
+<text class="tm" x="28" y="638" font-size="10.5">Generated 2026-12-13 04:00 UTC</text>
 </svg>
