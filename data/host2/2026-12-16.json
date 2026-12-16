@@ -1,27 +1,43 @@
 {
   "ccusageVersion": "20.1.3",
-  "collectedAt": "2026-12-16T04:00:07Z",
+  "collectedAt": "2026-12-16T13:00:13Z",
   "date": "2026-12-16",
   "host": "host2",
   "sources": {
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 116121,
-      "costUSD": 0.369281,
-      "input": 39540,
+      "cacheRead": 1816336,
+      "costUSD": 1.264196,
+      "input": 173611,
       "models": {
         "gpt-5.6-sol": {
           "cacheCreation": 0,
-          "cacheRead": 116121,
-          "input": 39540,
-          "output": 3784,
-          "reasoningOutput": 1704,
-          "total": 159445
+          "cacheRead": 387801,
+          "input": 47633,
+          "output": 7858,
+          "reasoningOutput": 3088,
+          "total": 443292
+        },
+        "gpt-5.6-terra": {
+          "cacheCreation": 0,
+          "cacheRead": 482146,
+          "input": 43401,
+          "output": 6953,
+          "reasoningOutput": 1666,
+          "total": 532500
+        },
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 946389,
+          "input": 82577,
+          "output": 6993,
+          "reasoningOutput": 1261,
+          "total": 1035959
         }
       },
-      "output": 3784,
-      "reasoningOutput": 1704,
-      "total": 159445
+      "output": 21804,
+      "reasoningOutput": 6015,
+      "total": 2011751
     }
   },
   "status": "partial",
