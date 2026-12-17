@@ -1,0 +1,29 @@
+{
+  "ccusageVersion": "20.1.3",
+  "collectedAt": "2026-12-17T04:00:19Z",
+  "date": "2026-12-17",
+  "host": "host2",
+  "sources": {
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 1339522,
+      "costUSD": 0.464208,
+      "input": 111658,
+      "models": {
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 1339522,
+          "input": 111658,
+          "output": 10694,
+          "reasoningOutput": 2178,
+          "total": 1461874
+        }
+      },
+      "output": 10694,
+      "reasoningOutput": 2178,
+      "total": 1461874
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
