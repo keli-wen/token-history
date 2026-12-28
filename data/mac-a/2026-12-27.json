@@ -1,6 +1,6 @@
 {
-  "ccusageVersion": "20.1.4",
-  "collectedAt": "2026-12-28T14:04:10Z",
+  "ccusageVersion": "20.1.5",
+  "collectedAt": "2026-12-28T16:32:13Z",
   "date": "2026-12-27",
   "host": "mac-a",
   "sources": {
@@ -49,7 +49,7 @@
     "codex": {
       "cacheCreation": 0,
       "cacheRead": 222793573,
-      "costUSD": 182.034537,
+      "costUSD": 183.01883,
       "input": 3672588,
       "models": {
         "gpt-5.6-luna": {
