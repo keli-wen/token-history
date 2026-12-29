@@ -1,14 +1,14 @@
 {
   "ccusageVersion": "20.1.7",
-  "collectedAt": "2026-12-29T13:00:33Z",
+  "collectedAt": "2026-12-29T16:30:20Z",
   "date": "2026-12-29",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 582874037,
-      "costUSD": 244.010436,
-      "input": 34783998,
+      "cacheRead": 752337415,
+      "costUSD": 312.382855,
+      "input": 46408037,
       "models": {
         "claude-opus-5-5": {
           "cacheCreation": 0,
@@ -18,21 +18,29 @@
           "output": 233646,
           "total": 7756627
         },
+        "claude-opus-5-5-medium": {
+          "cacheCreation": 0,
+          "cacheRead": 88685,
+          "costUSD": 0.908161,
+          "input": 174516,
+          "output": 9618,
+          "total": 272819
+        },
         "gemini-4-carbon": {
           "cacheCreation": 0,
-          "cacheRead": 42376498,
-          "costUSD": 32.665704,
-          "input": 4222366,
-          "output": 169549,
-          "total": 46768413
+          "cacheRead": 44903079,
+          "costUSD": 35.835612,
+          "input": 4488424,
+          "output": 184771,
+          "total": 49576274
         },
         "gemini-4-helium": {
           "cacheCreation": 0,
-          "cacheRead": 162800406,
-          "costUSD": 32.735961,
-          "input": 6953544,
-          "output": 1002600,
-          "total": 170756550
+          "cacheRead": 198974674,
+          "costUSD": 42.379707,
+          "input": 9939719,
+          "output": 1214269,
+          "total": 210128662
         },
         "gemini-4-hydrogen": {
           "cacheCreation": 0,
@@ -44,38 +52,46 @@
         },
         "gemini-4-hydrogen-tiered-high": {
           "cacheCreation": 0,
-          "cacheRead": 200806,
-          "costUSD": 0.536607,
-          "input": 219838,
-          "output": 8965,
-          "total": 429609
+          "cacheRead": 6273081,
+          "costUSD": 3.097164,
+          "input": 1322127,
+          "output": 54847,
+          "total": 7650055
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 367763635,
-          "costUSD": 168.788864,
-          "input": 22603323,
-          "output": 1444927,
-          "total": 391811885
+          "cacheRead": 492365204,
+          "costUSD": 220.878913,
+          "input": 29698324,
+          "output": 1792307,
+          "total": 523855835
         }
       },
-      "output": 2882526,
-      "total": 622729503
+      "output": 3512297,
+      "total": 805101292
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 453608290,
-      "costUSD": 329.742641,
-      "input": 8651837,
+      "cacheRead": 648878042,
+      "costUSD": 467.048345,
+      "input": 11965616,
       "models": {
         "gpt-5.6-luna": {
           "cacheCreation": 0,
-          "cacheRead": 12236001,
-          "input": 2414078,
+          "cacheRead": 27197722,
+          "input": 3160918,
           "modelNameIsFallback": true,
-          "output": 12675,
-          "reasoningOutput": 5426,
-          "total": 14662754
+          "output": 27196,
+          "reasoningOutput": 10998,
+          "total": 30385836
+        },
+        "gpt-6.1-terra": {
+          "cacheCreation": 0,
+          "cacheRead": 1361176,
+          "input": 79222,
+          "output": 1695,
+          "reasoningOutput": 210,
+          "total": 1442093
         },
         "gpt-6.2-sol": {
           "cacheCreation": 0,
@@ -87,18 +103,18 @@
         },
         "gpt-6.3-astra": {
           "cacheCreation": 0,
-          "cacheRead": 439891400,
-          "input": 5944206,
-          "output": 927899,
-          "reasoningOutput": 142848,
-          "total": 446763505
+          "cacheRead": 618838255,
+          "input": 8431923,
+          "output": 1379841,
+          "reasoningOutput": 218197,
+          "total": 628650019
         }
       },
-      "output": 965409,
-      "reasoningOutput": 151954,
-      "total": 463225536
+      "output": 1433567,
+      "reasoningOutput": 233085,
+      "total": 662277225
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
