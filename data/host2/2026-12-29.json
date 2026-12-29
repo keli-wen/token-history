@@ -1,6 +1,6 @@
 {
-  "ccusageVersion": "20.1.5",
-  "collectedAt": "2026-12-29T13:04:28Z",
+  "ccusageVersion": "20.1.7",
+  "collectedAt": "2026-12-29T16:30:19Z",
   "date": "2026-12-29",
   "host": "host2",
   "sources": {
@@ -24,6 +24,6 @@
       "total": 1187375
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
