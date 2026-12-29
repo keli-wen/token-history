@@ -1,38 +1,38 @@
 {
-  "ccusageVersion": "20.1.5",
-  "collectedAt": "2026-12-29T04:01:03Z",
+  "ccusageVersion": "20.1.7",
+  "collectedAt": "2026-12-29T13:00:33Z",
   "date": "2026-12-29",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 334447175,
-      "costUSD": 107.340016,
-      "input": 15095561,
+      "cacheRead": 582874037,
+      "costUSD": 244.010436,
+      "input": 34783998,
       "models": {
         "claude-opus-5-5": {
           "cacheCreation": 0,
-          "cacheRead": 71972,
-          "costUSD": 0.505502,
-          "input": 54752,
-          "output": 13605,
-          "total": 140329
+          "cacheRead": 6928694,
+          "costUSD": 8.435807,
+          "input": 594287,
+          "output": 233646,
+          "total": 7756627
         },
         "gemini-4-carbon": {
           "cacheCreation": 0,
-          "cacheRead": 30124586,
-          "costUSD": 17.331133,
-          "input": 1708039,
-          "output": 94589,
-          "total": 31927214
+          "cacheRead": 42376498,
+          "costUSD": 32.665704,
+          "input": 4222366,
+          "output": 169549,
+          "total": 46768413
         },
         "gemini-4-helium": {
           "cacheCreation": 0,
-          "cacheRead": 144283057,
-          "costUSD": 29.33137,
-          "input": 6306624,
-          "output": 908489,
-          "total": 151498170
+          "cacheRead": 162800406,
+          "costUSD": 32.735961,
+          "input": 6953544,
+          "output": 1002600,
+          "total": 170756550
         },
         "gemini-4-hydrogen": {
           "cacheCreation": 0,
@@ -42,53 +42,61 @@
           "output": 22839,
           "total": 3017477
         },
+        "gemini-4-hydrogen-tiered-high": {
+          "cacheCreation": 0,
+          "cacheRead": 200806,
+          "costUSD": 0.536607,
+          "input": 219838,
+          "output": 8965,
+          "total": 429609
+        },
         "gemini-4-neon": {
           "cacheCreation": 0,
-          "cacheRead": 157163562,
-          "costUSD": 59.324517,
-          "input": 6835506,
-          "output": 404803,
-          "total": 164403871
+          "cacheRead": 367763635,
+          "costUSD": 168.788864,
+          "input": 22603323,
+          "output": 1444927,
+          "total": 391811885
         }
       },
-      "output": 1444325,
-      "total": 352049800
+      "output": 2882526,
+      "total": 622729503
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 194244443,
-      "costUSD": 143.203637,
-      "input": 3521251,
+      "cacheRead": 453608290,
+      "costUSD": 329.742641,
+      "input": 8651837,
       "models": {
         "gpt-5.6-luna": {
           "cacheCreation": 0,
-          "cacheRead": 6554580,
-          "input": 1206459,
+          "cacheRead": 12236001,
+          "input": 2414078,
           "modelNameIsFallback": true,
-          "output": 7186,
-          "reasoningOutput": 2975,
-          "total": 7768225
+          "output": 12675,
+          "reasoningOutput": 5426,
+          "total": 14662754
         },
         "gpt-6.2-sol": {
           "cacheCreation": 0,
-          "cacheRead": 386113,
-          "input": 72529,
-          "output": 4149,
-          "reasoningOutput": 1203,
-          "total": 462791
+          "cacheRead": 1480889,
+          "input": 293553,
+          "output": 24835,
+          "reasoningOutput": 3680,
+          "total": 1799277
         },
         "gpt-6.3-astra": {
           "cacheCreation": 0,
-          "cacheRead": 187303750,
-          "input": 2242263,
-          "output": 347116,
-          "reasoningOutput": 55959,
-          "total": 189893129
+          "cacheRead": 439891400,
+          "input": 5944206,
+          "output": 927899,
+          "reasoningOutput": 142848,
+          "total": 446763505
         }
       },
-      "output": 358451,
-      "reasoningOutput": 60137,
-      "total": 198124145
+      "output": 965409,
+      "reasoningOutput": 151954,
+      "total": 463225536
     }
   },
   "status": "partial",
