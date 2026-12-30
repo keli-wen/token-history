@@ -18,7 +18,7 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 </style>
 <rect class="bg" width="880" height="368"/>
 <text class="t" x="28" y="30" font-size="17" font-weight="600">Daily token usage</text>
-<text class="t2" x="28" y="50" font-size="12">Nov 30, 2026 – Dec 29, 2026 · 26B tokens over 30 days</text>
+<text class="t2" x="28" y="50" font-size="12">Dec 01, 2026 – Dec 30, 2026 · 26B tokens over 30 days</text>
 <rect class="s-claude" x="28" y="62" width="10" height="10" rx="2"/>
 <text class="t2" x="44" y="71" font-size="12">Claude Code</text>
 <rect class="s-codex" x="127" y="62" width="10" height="10" rx="2"/>
@@ -39,78 +39,78 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <line class="grid" x1="76" y1="92.0" x2="852" y2="92.0"/>
 <text class="tm" x="66" y="96.0" font-size="11" text-anchor="end">3.0B</text>
 <line class="axis" x1="76" y1="316.0" x2="852" y2="316.0"/>
-<path class="s-codex" d="M80.9,316.0 h16.0 v0.0 h-16.0 Z"/>
-<path class="s-gemini" d="M80.9,314.0 V308.8 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V314.0 Z"/>
-<path class="s-codex" d="M106.8,312.7 h16.0 v3.3 h-16.0 Z"/>
-<path class="s-gemini" d="M106.8,310.7 V281.0 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V310.7 Z"/>
-<text class="tm" x="114.8" y="336" font-size="10.5" text-anchor="middle">12/01</text>
-<path class="s-codex" d="M132.6,312.0 h16.0 v4.0 h-16.0 Z"/>
-<path class="s-gemini" d="M132.6,310.0 V253.8 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V310.0 Z"/>
-<path class="s-codex" d="M158.5,306.8 h16.0 v9.2 h-16.0 Z"/>
-<path class="s-gemini" d="M158.5,304.8 V228.9 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V304.8 Z"/>
-<path class="s-claude" d="M184.4,316.0 h16.0 v0.0 h-16.0 Z"/>
-<path class="s-codex" d="M184.4,255.0 h16.0 v59.6 h-16.0 Z"/>
-<path class="s-gemini" d="M184.4,253.0 V208.1 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V253.0 Z"/>
-<path class="s-claude" d="M210.2,313.9 h16.0 v2.1 h-16.0 Z"/>
-<path class="s-codex" d="M210.2,299.0 h16.0 v12.9 h-16.0 Z"/>
-<path class="s-gemini" d="M210.2,297.0 V279.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V297.0 Z"/>
-<text class="tm" x="218.3" y="336" font-size="10.5" text-anchor="middle">12/05</text>
-<path class="s-codex" d="M236.1,315.0 h16.0 v1.0 h-16.0 Z"/>
-<path class="s-gemini" d="M236.1,313.0 V307.5 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V313.0 Z"/>
-<path class="s-codex" d="M262.0,300.6 h16.0 v15.4 h-16.0 Z"/>
-<path class="s-gemini" d="M262.0,298.6 V229.8 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V298.6 Z"/>
-<path class="s-codex" d="M287.8,291.8 h16.0 v24.2 h-16.0 Z"/>
-<path class="s-gemini" d="M287.8,289.8 V212.3 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V289.8 Z"/>
-<path class="s-claude" d="M313.7,316.0 h16.0 v0.0 h-16.0 Z"/>
-<path class="s-codex" d="M313.7,293.3 h16.0 v22.0 h-16.0 Z"/>
-<path class="s-gemini" d="M313.7,291.3 V219.5 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V291.3 Z"/>
-<text class="tm" x="321.7" y="336" font-size="10.5" text-anchor="middle">12/09</text>
-<path class="s-codex" d="M339.6,286.2 h16.0 v29.8 h-16.0 Z"/>
-<path class="s-gemini" d="M339.6,284.2 V225.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V284.2 Z"/>
-<path class="s-codex" d="M365.4,314.0 h16.0 v2.0 h-16.0 Z"/>
-<path class="s-gemini" d="M365.4,312.0 V291.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V312.0 Z"/>
-<path class="s-codex" d="M391.3,306.4 h16.0 v9.6 h-16.0 Z"/>
-<path class="s-gemini" d="M391.3,304.4 V301.6 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V304.4 Z"/>
-<path class="s-codex" d="M417.2,277.2 h16.0 v38.8 h-16.0 Z"/>
-<path class="s-gemini" d="M417.2,275.2 V265.3 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V275.2 Z"/>
-<text class="tm" x="425.2" y="336" font-size="10.5" text-anchor="middle">12/13</text>
-<path class="s-codex" d="M443.0,222.3 h16.0 v93.7 h-16.0 Z"/>
-<path class="s-gemini" d="M443.0,220.3 V190.8 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V220.3 Z"/>
-<path class="s-codex" d="M468.9,303.8 h16.0 v12.2 h-16.0 Z"/>
-<path class="s-gemini" d="M468.9,301.8 V261.9 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V301.8 Z"/>
-<path class="s-codex" d="M494.8,304.8 h16.0 v11.2 h-16.0 Z"/>
-<path class="s-gemini" d="M494.8,302.8 V285.0 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V302.8 Z"/>
-<path class="s-codex" d="M520.6,239.5 h16.0 v76.5 h-16.0 Z"/>
-<path class="s-gemini" d="M520.6,237.5 V115.4 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V237.5 Z"/>
-<text class="tm" x="528.7" y="336" font-size="10.5" text-anchor="middle">12/17</text>
-<path class="s-codex" d="M546.5,310.7 h16.0 v5.3 h-16.0 Z"/>
-<path class="s-gemini" d="M546.5,308.7 V269.6 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V308.7 Z"/>
-<path class="s-codex" d="M572.4,316.0 h16.0 v0.0 h-16.0 Z"/>
-<path class="s-gemini" d="M572.4,315.4 V312.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V315.4 Z"/>
-<path class="s-codex" d="M598.2,271.8 h16.0 v44.2 h-16.0 Z"/>
-<path class="s-gemini" d="M598.2,269.8 V241.6 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V269.8 Z"/>
-<path class="s-codex" d="M624.1,303.1 h16.0 v12.9 h-16.0 Z"/>
-<path class="s-gemini" d="M624.1,301.1 V263.0 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V301.1 Z"/>
-<text class="tm" x="632.1" y="336" font-size="10.5" text-anchor="middle">12/21</text>
-<path class="s-codex" d="M650.0,290.5 h16.0 v25.5 h-16.0 Z"/>
-<path class="s-gemini" d="M650.0,288.5 V159.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V288.5 Z"/>
-<path class="s-codex" d="M675.8,311.7 h16.0 v4.3 h-16.0 Z"/>
-<path class="s-gemini" d="M675.8,309.7 V271.2 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V309.7 Z"/>
-<path class="s-codex" d="M701.7,316.0 h16.0 v0.0 h-16.0 Z"/>
-<path class="s-gemini" d="M701.7,314.9 V294.1 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V314.9 Z"/>
-<path class="s-codex" d="M727.6,308.3 h16.0 v7.7 h-16.0 Z"/>
-<path class="s-gemini" d="M727.6,306.3 V306.0 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V306.3 Z"/>
-<text class="tm" x="735.6" y="336" font-size="10.5" text-anchor="middle">12/25</text>
-<path class="s-codex" d="M753.4,309.5 h16.0 v6.5 h-16.0 Z"/>
-<path class="s-gemini" d="M753.4,307.5 V307.5 a1.8,1.8 0 0 1 1.8,-1.8 h12.5 a1.8,1.8 0 0 1 1.8,1.8 V307.5 Z"/>
-<path class="s-codex" d="M779.3,300.9 h16.0 v15.1 h-16.0 Z"/>
-<path class="s-gemini" d="M779.3,298.9 V296.6 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V298.9 Z"/>
-<path class="s-codex" d="M805.2,296.3 h16.0 v19.7 h-16.0 Z"/>
-<path class="s-gemini" d="M805.2,294.3 V277.4 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V294.3 Z"/>
-<path class="s-codex" d="M831.0,268.5 h16.0 v47.5 h-16.0 Z"/>
-<path class="s-gemini" d="M831.0,266.5 V210.3 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V266.5 Z"/>
-<text class="tm" x="839.1" y="336" font-size="10.5" text-anchor="middle">12/29</text>
-<text class="t" x="528.7" y="103.4" font-size="11.5" font-weight="600" text-anchor="middle">2.7B</text>
-<text class="t" x="839.1" y="198.3" font-size="11.5" font-weight="600" text-anchor="middle">1.5B</text>
-<text class="tm" x="28" y="354" font-size="10.5">Generated 2026-12-29 16:30 UTC</text>
+<path class="s-codex" d="M80.9,312.7 h16.0 v3.3 h-16.0 Z"/>
+<path class="s-gemini" d="M80.9,310.7 V281.0 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V310.7 Z"/>
+<path class="s-codex" d="M106.8,312.0 h16.0 v4.0 h-16.0 Z"/>
+<path class="s-gemini" d="M106.8,310.0 V253.8 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V310.0 Z"/>
+<text class="tm" x="114.8" y="336" font-size="10.5" text-anchor="middle">12/02</text>
+<path class="s-codex" d="M132.6,306.8 h16.0 v9.2 h-16.0 Z"/>
+<path class="s-gemini" d="M132.6,304.8 V228.9 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V304.8 Z"/>
+<path class="s-claude" d="M158.5,316.0 h16.0 v0.0 h-16.0 Z"/>
+<path class="s-codex" d="M158.5,255.0 h16.0 v59.6 h-16.0 Z"/>
+<path class="s-gemini" d="M158.5,253.0 V208.1 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V253.0 Z"/>
+<path class="s-claude" d="M184.4,313.9 h16.0 v2.1 h-16.0 Z"/>
+<path class="s-codex" d="M184.4,299.0 h16.0 v12.9 h-16.0 Z"/>
+<path class="s-gemini" d="M184.4,297.0 V279.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V297.0 Z"/>
+<path class="s-codex" d="M210.2,315.0 h16.0 v1.0 h-16.0 Z"/>
+<path class="s-gemini" d="M210.2,313.0 V307.5 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V313.0 Z"/>
+<text class="tm" x="218.3" y="336" font-size="10.5" text-anchor="middle">12/06</text>
+<path class="s-codex" d="M236.1,300.6 h16.0 v15.4 h-16.0 Z"/>
+<path class="s-gemini" d="M236.1,298.6 V229.8 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V298.6 Z"/>
+<path class="s-codex" d="M262.0,291.8 h16.0 v24.2 h-16.0 Z"/>
+<path class="s-gemini" d="M262.0,289.8 V212.3 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V289.8 Z"/>
+<path class="s-claude" d="M287.8,316.0 h16.0 v0.0 h-16.0 Z"/>
+<path class="s-codex" d="M287.8,293.3 h16.0 v22.0 h-16.0 Z"/>
+<path class="s-gemini" d="M287.8,291.3 V219.5 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V291.3 Z"/>
+<path class="s-codex" d="M313.7,286.2 h16.0 v29.8 h-16.0 Z"/>
+<path class="s-gemini" d="M313.7,284.2 V225.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V284.2 Z"/>
+<text class="tm" x="321.7" y="336" font-size="10.5" text-anchor="middle">12/10</text>
+<path class="s-codex" d="M339.6,314.0 h16.0 v2.0 h-16.0 Z"/>
+<path class="s-gemini" d="M339.6,312.0 V291.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V312.0 Z"/>
+<path class="s-codex" d="M365.4,306.4 h16.0 v9.6 h-16.0 Z"/>
+<path class="s-gemini" d="M365.4,304.4 V301.6 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V304.4 Z"/>
+<path class="s-codex" d="M391.3,277.2 h16.0 v38.8 h-16.0 Z"/>
+<path class="s-gemini" d="M391.3,275.2 V265.3 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V275.2 Z"/>
+<path class="s-codex" d="M417.2,222.3 h16.0 v93.7 h-16.0 Z"/>
+<path class="s-gemini" d="M417.2,220.3 V190.8 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V220.3 Z"/>
+<text class="tm" x="425.2" y="336" font-size="10.5" text-anchor="middle">12/14</text>
+<path class="s-codex" d="M443.0,303.8 h16.0 v12.2 h-16.0 Z"/>
+<path class="s-gemini" d="M443.0,301.8 V261.9 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V301.8 Z"/>
+<path class="s-codex" d="M468.9,304.8 h16.0 v11.2 h-16.0 Z"/>
+<path class="s-gemini" d="M468.9,302.8 V285.0 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V302.8 Z"/>
+<path class="s-codex" d="M494.8,239.5 h16.0 v76.5 h-16.0 Z"/>
+<path class="s-gemini" d="M494.8,237.5 V115.4 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V237.5 Z"/>
+<path class="s-codex" d="M520.6,310.7 h16.0 v5.3 h-16.0 Z"/>
+<path class="s-gemini" d="M520.6,308.7 V269.6 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V308.7 Z"/>
+<text class="tm" x="528.7" y="336" font-size="10.5" text-anchor="middle">12/18</text>
+<path class="s-codex" d="M546.5,316.0 h16.0 v0.0 h-16.0 Z"/>
+<path class="s-gemini" d="M546.5,315.4 V312.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V315.4 Z"/>
+<path class="s-codex" d="M572.4,271.8 h16.0 v44.2 h-16.0 Z"/>
+<path class="s-gemini" d="M572.4,269.8 V241.6 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V269.8 Z"/>
+<path class="s-codex" d="M598.2,303.1 h16.0 v12.9 h-16.0 Z"/>
+<path class="s-gemini" d="M598.2,301.1 V263.0 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V301.1 Z"/>
+<path class="s-codex" d="M624.1,290.5 h16.0 v25.5 h-16.0 Z"/>
+<path class="s-gemini" d="M624.1,288.5 V159.7 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V288.5 Z"/>
+<text class="tm" x="632.1" y="336" font-size="10.5" text-anchor="middle">12/22</text>
+<path class="s-codex" d="M650.0,311.7 h16.0 v4.3 h-16.0 Z"/>
+<path class="s-gemini" d="M650.0,309.7 V271.2 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V309.7 Z"/>
+<path class="s-codex" d="M675.8,316.0 h16.0 v0.0 h-16.0 Z"/>
+<path class="s-gemini" d="M675.8,314.9 V294.1 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V314.9 Z"/>
+<path class="s-codex" d="M701.7,308.3 h16.0 v7.7 h-16.0 Z"/>
+<path class="s-gemini" d="M701.7,306.3 V306.0 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V306.3 Z"/>
+<path class="s-codex" d="M727.6,309.5 h16.0 v6.5 h-16.0 Z"/>
+<path class="s-gemini" d="M727.6,307.5 V307.5 a1.8,1.8 0 0 1 1.8,-1.8 h12.5 a1.8,1.8 0 0 1 1.8,1.8 V307.5 Z"/>
+<text class="tm" x="735.6" y="336" font-size="10.5" text-anchor="middle">12/26</text>
+<path class="s-codex" d="M753.4,300.9 h16.0 v15.1 h-16.0 Z"/>
+<path class="s-gemini" d="M753.4,298.9 V296.6 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V298.9 Z"/>
+<path class="s-codex" d="M779.3,296.3 h16.0 v19.7 h-16.0 Z"/>
+<path class="s-gemini" d="M779.3,294.3 V277.4 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V294.3 Z"/>
+<path class="s-codex" d="M805.2,268.5 h16.0 v47.5 h-16.0 Z"/>
+<path class="s-gemini" d="M805.2,266.5 V210.3 a4.0,4.0 0 0 1 4.0,-4.0 h8.0 a4.0,4.0 0 0 1 4.0,4.0 V266.5 Z"/>
+<path class="s-codex wip" d="M831.0,314.3 h16.0 v1.7 h-16.0 Z"/>
+<path class="s-gemini wip" d="M831.0,312.3 V312.3 a2.2,2.2 0 0 1 2.2,-2.2 h11.6 a2.2,2.2 0 0 1 2.2,2.2 V312.3 Z"/>
+<text class="tm" x="839.1" y="336" font-size="10.5" text-anchor="middle">12/30</text>
+<text class="t" x="502.8" y="103.4" font-size="11.5" font-weight="600" text-anchor="middle">2.7B</text>
+<text class="t" x="839.1" y="302.1" font-size="11.5" font-weight="600" text-anchor="middle">79M</text>
+<text class="tm" x="28" y="354" font-size="10.5">Generated 2026-12-30 04:01 UTC</text>
 </svg>
