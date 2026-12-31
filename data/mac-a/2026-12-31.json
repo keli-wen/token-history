@@ -1,15 +1,23 @@
 {
-  "ccusageVersion": "20.1.7",
-  "collectedAt": "2026-12-31T13:00:23Z",
+  "ccusageVersion": "20.1.8",
+  "collectedAt": "2026-12-31T16:53:12Z",
   "date": "2026-12-31",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
-      "cacheRead": 92967253,
-      "costUSD": 25.593724,
-      "input": 3497666,
+      "cacheRead": 95676734,
+      "costUSD": 27.883946,
+      "input": 4016031,
       "models": {
+        "gemini-4-carbon": {
+          "cacheCreation": 0,
+          "cacheRead": 1183905,
+          "costUSD": 1.435549,
+          "input": 137257,
+          "output": 6023,
+          "total": 1327185
+        },
         "gemini-4-helium": {
           "cacheCreation": 0,
           "cacheRead": 21476668,
@@ -17,6 +25,14 @@
           "input": 1216516,
           "output": 121847,
           "total": 22815031
+        },
+        "gemini-4-hydrogen-tiered-high": {
+          "cacheCreation": 0,
+          "cacheRead": 1525576,
+          "costUSD": 0.854673,
+          "input": 381108,
+          "output": 9120,
+          "total": 1915804
         },
         "gemini-4-neon": {
           "cacheCreation": 0,
@@ -27,8 +43,8 @@
           "total": 73898253
         }
       },
-      "output": 248365,
-      "total": 96862311
+      "output": 263508,
+      "total": 100145123
     },
     "codex": {
       "cacheCreation": 0,
@@ -50,6 +66,6 @@
       "total": 5438531
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "Asia/Shanghai"
 }
