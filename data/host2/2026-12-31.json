@@ -1,0 +1,29 @@
+{
+  "ccusageVersion": "20.1.7",
+  "collectedAt": "2026-12-31T04:00:19Z",
+  "date": "2026-12-31",
+  "host": "host2",
+  "sources": {
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 764558,
+      "costUSD": 1.009343,
+      "input": 66435,
+      "models": {
+        "gpt-6.3-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 764558,
+          "input": 66435,
+          "output": 4301,
+          "reasoningOutput": 153,
+          "total": 835294
+        }
+      },
+      "output": 4301,
+      "reasoningOutput": 153,
+      "total": 835294
+    }
+  },
+  "status": "partial",
+  "timezone": "Asia/Shanghai"
+}
