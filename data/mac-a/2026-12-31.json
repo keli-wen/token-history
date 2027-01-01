@@ -1,13 +1,13 @@
 {
   "ccusageVersion": "20.1.8",
-  "collectedAt": "2026-12-31T16:53:12Z",
+  "collectedAt": "2027-01-01T04:00:26Z",
   "date": "2026-12-31",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
       "cacheRead": 95676734,
-      "costUSD": 27.883946,
+      "costUSD": 26.218129,
       "input": 4016031,
       "models": {
         "gemini-4-carbon": {
@@ -21,7 +21,7 @@
         "gemini-4-helium": {
           "cacheCreation": 0,
           "cacheRead": 21476668,
-          "costUSD": 4.805242,
+          "costUSD": 3.139425,
           "input": 1216516,
           "output": 121847,
           "total": 22815031

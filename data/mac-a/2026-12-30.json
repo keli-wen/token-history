@@ -1,13 +1,13 @@
 {
   "ccusageVersion": "20.1.8",
-  "collectedAt": "2026-12-31T16:53:12Z",
+  "collectedAt": "2027-01-01T04:00:26Z",
   "date": "2026-12-30",
   "host": "mac-a",
   "sources": {
     "antigravity": {
       "cacheCreation": 0,
       "cacheRead": 512361367,
-      "costUSD": 195.862719,
+      "costUSD": 188.362228,
       "input": 29514785,
       "models": {
         "claude-opus-5-5": {
@@ -29,7 +29,7 @@
         "gemini-4-helium": {
           "cacheCreation": 0,
           "cacheRead": 148471243,
-          "costUSD": 21.636032,
+          "costUSD": 14.135541,
           "input": 3564609,
           "output": 526792,
           "total": 152562644
