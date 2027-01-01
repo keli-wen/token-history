@@ -45,19 +45,19 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <path fill="none" stroke="var(--codex)" stroke-width="1.6" stroke-linecap="round" d="M744.0,236.0 Q721.8,283.7 719.0,336.3"/>
 <path fill="none" stroke="var(--codex)" stroke-width="1.6" stroke-linecap="round" d="M716.7,331.3 L719.0,336.3 M719.0,336.3 L721.8,331.6"/>
 <text class="hx" x="750.0" y="234.0" font-size="13" text-anchor="start" font-weight="700" transform="rotate(-1.6 750.0 234.0)">CODEX</text>
-<text class="hx2" x="750.0" y="250.0" font-size="12" text-anchor="start" transform="rotate(-1.4 750.0 250.0)">14M*</text>
+<text class="hx2" x="750.0" y="250.0" font-size="12" text-anchor="start" transform="rotate(-1.4 750.0 250.0)">14M</text>
 </g>
 <g class="late">
 <path fill="none" stroke="var(--gemini)" stroke-width="1.6" stroke-linecap="round" d="M744.0,276.0 Q722.2,302.9 719.0,337.3"/>
 <path fill="none" stroke="var(--gemini)" stroke-width="1.6" stroke-linecap="round" d="M716.9,332.2 L719.0,337.3 M719.0,337.3 L722.0,332.7"/>
 <text class="hx" x="750.0" y="274.0" font-size="13" text-anchor="start" font-weight="700" transform="rotate(0.3 750.0 274.0)">GEMINI</text>
-<text class="hx2" x="750.0" y="290.0" font-size="12" text-anchor="start" transform="rotate(-0.1 750.0 290.0)">5.6M*</text>
+<text class="hx2" x="750.0" y="290.0" font-size="12" text-anchor="start" transform="rotate(-0.1 750.0 290.0)">5.6M</text>
 </g>
 <g class="late">
 <path fill="none" stroke="var(--claude)" stroke-width="1.6" stroke-linecap="round" d="M744.0,316.0 Q724.9,319.5 719.0,338.0"/>
 <path fill="none" stroke="var(--claude)" stroke-width="1.6" stroke-linecap="round" d="M718.0,332.6 L719.0,338.0 M719.0,338.0 L722.9,334.2"/>
 <text class="hx" x="750.0" y="314.0" font-size="13" text-anchor="start" font-weight="700" transform="rotate(0.3 750.0 314.0)">CLAUDE CODE</text>
-<text class="hx2" x="750.0" y="330.0" font-size="12" text-anchor="start" transform="rotate(0.4 750.0 330.0)">0*</text>
+<text class="hx2" x="750.0" y="330.0" font-size="12" text-anchor="start" transform="rotate(0.4 750.0 330.0)">0</text>
 </g>
 <g class="late">
 <path class="ink" stroke-width="1.6" d="M512.2,115.5 Q516.0,118.7 516.1,120.5 Q516.3,122.4 517.7,124.1 Q519.1,125.9 518.0,127.6 Q516.9,129.3 515.7,131.4 Q514.5,133.5 513.1,135.2 Q511.7,136.8 510.3,137.9 Q508.8,139.1 506.4,139.6 Q503.9,140.1 501.6,140.7 Q499.3,141.3 496.9,140.9 Q494.5,140.6 492.2,141.3 Q490.0,142.0 487.8,140.2 Q485.5,138.4 483.3,137.3 Q481.1,136.2 479.5,135.0 Q478.0,133.8 477.4,132.3 Q476.7,130.8 475.4,128.7 Q474.1,126.7 474.9,124.6 Q475.7,122.6 475.7,120.8 Q475.8,119.0 477.8,117.2 Q479.8,115.4 481.8,113.8 Q483.7,112.2 485.7,112.4 Q487.8,112.5 490.0,111.0 Q492.1,109.5 494.6,110.0 Q497.1,110.6 499.5,109.7 Q501.8,108.8 504.2,110.2 Q506.5,111.6 508.7,112.6 Q510.9,113.5 512.6,115.6 Q514.3,117.7 515.6,119.1 Q516.8,120.5 517.0,122.1 Q517.2,123.7 517.5,125.7 L517.8,127.7"/>
@@ -66,5 +66,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="hx" x="613.4" y="88.0" font-size="13.5" text-anchor="start" font-weight="700" transform="rotate(0.6 613.4 88.0)">THE DAY THE AGENTS TOOK OVER</text>
 <text class="hx2" x="615.4" y="105.0" font-size="12" text-anchor="start" transform="rotate(1.3 615.4 105.0)">(1.8B tokens. one day. dec 22.)</text>
 </g>
-<text class="hxm" x="28.0" y="386.0" font-size="11" text-anchor="start" transform="rotate(-0.5 28.0 386.0)">Generated 2027-01-01 16:30 UTC</text>
+<text class="hxm" x="28.0" y="386.0" font-size="11" text-anchor="start" transform="rotate(-0.5 28.0 386.0)">Generated 2027-01-01 16:31 UTC</text>
 </svg>
