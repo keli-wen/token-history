@@ -27,8 +27,8 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <text class="t2" x="200" y="73" font-size="12">Gemini</text>
 <line class="grid" x1="28" y1="128" x2="848" y2="128"/>
 <text class="t2" x="28" y="116.0" font-size="12.5">Dec 28 – Jan 03</text>
-<path class="s-codex wip" d="M186.0,105.5 H304.1 V118.5 H186.0 A6.0,6.0 0 0 1 180.0,112.5 V111.5 A6.0,6.0 0 0 1 186.0,105.5 Z"/>
-<path class="s-gemini wip" d="M306.1,105.5 H439.2 A6.0,6.0 0 0 1 445.2,111.5 V112.5 A6.0,6.0 0 0 1 439.2,118.5 H306.1 V105.5 Z"/>
+<path class="s-codex wip" d="M186.0,105.5 H304.2 V118.5 H186.0 A6.0,6.0 0 0 1 180.0,112.5 V111.5 A6.0,6.0 0 0 1 186.0,105.5 Z"/>
+<path class="s-gemini wip" d="M306.2,105.5 H440.5 A6.0,6.0 0 0 1 446.5,111.5 V112.5 A6.0,6.0 0 0 1 440.5,118.5 H306.2 V105.5 Z"/>
 <text class="tm" x="848" y="116.0" font-size="12" text-anchor="end">3.3B *</text>
 <line class="grid" x1="28" y1="160" x2="848" y2="160"/>
 <text class="t2" x="28" y="148.0" font-size="12.5">Dec 21 – 27</text>
@@ -116,5 +116,5 @@ svg{--f:Poppins,Arial,"Helvetica Neue",sans-serif;--fs:Lora,Georgia,"Iowan Old S
 <path class="s-codex" d="M193.6,585.5 H202.7 V598.5 H193.6 V585.5 Z"/>
 <path class="s-gemini" d="M204.7,585.5 H210.2 A5.4,5.4 0 0 1 215.6,590.9 V593.1 A5.4,5.4 0 0 1 210.2,598.5 H204.7 V585.5 Z"/>
 <text class="tm" x="848" y="596.0" font-size="12" text-anchor="end">445M</text>
-<text class="tm" x="28" y="638" font-size="10.5">Generated 2027-01-02 04:01 UTC</text>
+<text class="tm" x="28" y="638" font-size="10.5">Generated 2027-01-02 13:00 UTC</text>
 </svg>
